@@ -1,0 +1,384 @@
+{
+ "trends": [
+  {
+   "q": "स्टॉक",
+   "traffic": "1000+",
+   "news": [
+    "Top 5 Shares: मार्केट गिरा, मगर इन 5 शेयरों ने पिछले हफ्ते दिया 69% तक रिटर्न; नंबर 1 पर रहा केसर पेट्रोप्रोडक्ट्स",
+    "Top Performing Stocks: बाजार में गिरावट, फिर भी इन 5 शेयरों ने भरी निवेशकों की झोली! एक हफ्ते में 69% तक रिटर्न"
+   ]
+  },
+  {
+   "q": "രോഹിത് പവാര്",
+   "traffic": "200+",
+   "news": [
+    "കലാപക്കൊടി ഉയർത്തി രോഹിത് പവാർ- delimitation bill | NCP",
+    "ശരദ് പവാർ വീണ്ടും ആശുപത്രിയിൽ | Sharad Pawar hospitalized in Mumbai due to dehydration"
+   ]
+  },
+  {
+   "q": "నీరు",
+   "traffic": "100+",
+   "news": [
+    "హైదరాబాద్‌కు తీరనున్న నీటి కష్టాలు.. షేక్‌పేటలో కొత్త ప్లాంట్‌.. ఉస్మాన్‌సాగర్‌ నుంచి మరో 21 ఎంజీడీల నీరు",
+    "హైదరాబాద్ వాసులకు అలర్ట్.. తాగునీటితో ఇంటి నేల తుడిస్తే రూ.20 వేల జరిమానా.."
+   ]
+  },
+  {
+   "q": "raptors vs nuggets",
+   "traffic": "100+",
+   "news": [
+    "Raptors - Nuggets LIVE. NBA latest updates",
+    "NBA: Denver Nuggets at Toronto Raptors"
+   ]
+  },
+  {
+   "q": "ಸಿದ್ದರಾಮಯ್ಯ",
+   "traffic": "100+",
+   "news": [
+    "ಬಸವ ಮಂಟಪ ವಿವಾದ; ಸಿದ್ದರಾಮಯ್ಯ 'ಮೌನ'ಕ್ಕೆ ಸತೀಶ್ ಜಾರಕಿಹೊಳಿ ತೀಕ್ಷ್ಣ ಪ್ರತಿಕ್ರಿಯೆ!",
+    "satish jarkiholi | ಬಾಗಲಕೋಟೆ: ಬಸವ-ಭೀಮ ಸಂಗಮ ಸಮಾವೇಶ ಉದ್ಘಾಟಿಸಿದ ಸಚಿವ ಸತೀಶ ಜಾರಕಿಹೊಳಿ"
+   ]
+  },
+  {
+   "q": "madurai",
+   "traffic": "200+",
+   "news": [
+    "Thirupparankundram case shows Article 144 allows State little wriggle room",
+    "Cheers, chants, and a charged atmosphere as lamp is lit at Thiruparankundram"
+   ]
+  },
+  {
+   "q": "विवेक ओबेरॉय",
+   "traffic": "100+",
+   "news": [
+    "'मेरे दोस्त की फिल्म है', सलमान खान की मातृभूमि पर बोले विवेक ओबेरॉय, दी सफलता की शुभकामनाएं",
+    "'सेना के शौर्य पर बनी फिल्मों को मिले सम्मान', सलमान की 'मातृभूमि' के मुरीद हुए विवेक ओबेरॉय, कह दी ये बड़ी..."
+   ]
+  },
+  {
+   "q": "জিতু কামাল",
+   "traffic": "100+",
+   "news": [
+    "Jeetu-Srijla: প্রত্যাখান সহ্য করতে পারছেন না জিতু? নাকি পরিস্থিতি সামলাতে পারছেন না সৃজলাই?",
+    "জীতুর আচরণে অতিষ্ঠ? ফিনালের আগে ‘বিগ বস’ ছাড়তে চাইলেন সৃজলা!"
+   ]
+  },
+  {
+   "q": "మిచెల్ మార్ష్",
+   "traffic": "100+",
+   "news": [
+    "AUS vs ENG: మార్ష్‌ శతకం వృథా",
+    "AUS vs ENG: మార్ష్ సెంచ‌రీ వృథా.. ఇంగ్లండ్ చేతిలో ఆస్ట్రేలియా ఓటమి"
+   ]
+  },
+  {
+   "q": "நவம்பர் 30",
+   "traffic": "200+",
+   "news": [
+    "இன்றைய ராசிப்பலன் - 30.11.2026",
+    "மகரம் - இன்றைய ராசி பலன் (30.11.2026)"
+   ]
+  }
+ ],
+ "health_trends": [
+  {
+   "q": "രോഹിത് പവാര്",
+   "traffic": "200+",
+   "news": [
+    "കലാപക്കൊടി ഉയർത്തി രോഹിത് പവാർ- delimitation bill | NCP",
+    "ശരദ് പവാർ വീണ്ടും ആശുപത്രിയിൽ | Sharad Pawar hospitalized in Mumbai due to dehydration"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "As India frames new Aircraft (Public Health) Rules, what passengers should know",
+   "source": "The Hindu",
+   "feed": "India health news"
+  },
+  {
+   "title": "Lower costs and better claims to drive health insurance: Experts",
+   "source": "Business Standard",
+   "feed": "India health news"
+  },
+  {
+   "title": "[Inquiry & Insights] What India's Household Health Surveys Reveal, and What They Leave Unanswered",
+   "source": "The Policy Edge",
+   "feed": "India health news"
+  },
+  {
+   "title": "Sashakt Nari, Sashakt Bharat",
+   "source": "www.pib.gov.in",
+   "feed": "India health news"
+  },
+  {
+   "title": "Preventive healthcare,research ecosystem key to India’s future : PM Modi | Akashvani News",
+   "source": "News On AIR",
+   "feed": "India health news"
+  },
+  {
+   "title": "India emerging as global healthcare powerhouse through indigenous research and affordable advanced treatments: Jitendra Singh",
+   "source": "DD News",
+   "feed": "India health news"
+  },
+  {
+   "title": "India's growing capabilities opening new healthcare frontiers worldwide: Minister Jitendra Singh",
+   "source": "ETHealthworld.com",
+   "feed": "India health news"
+  },
+  {
+   "title": "How India's Medical Innovations Are Reshaping Healthcare",
+   "source": "OC Academy",
+   "feed": "India health news"
+  },
+  {
+   "title": "Video | India's Next Growth Story: AI, Energy, Health & Innovation | NDTV World Summit",
+   "source": "NDTV",
+   "feed": "India health news"
+  },
+  {
+   "title": "AMR: The Silent Pandemic India Can No Longer Afford to Ignore",
+   "source": "Daily Excelsior",
+   "feed": "India health news"
+  },
+  {
+   "title": "Climate plans must factor health resilience",
+   "source": "The Hindu",
+   "feed": "India health news"
+  },
+  {
+   "title": "Mizoram: Central official reviews healthcare challenges at India-Myanmar border",
+   "source": "ThePrint",
+   "feed": "India health news"
+  },
+  {
+   "title": "Sharad Pawar's health improving, says close aide; INDIA bloc leaders to meet him",
+   "source": "Rediff.com",
+   "feed": "India health news"
+  },
+  {
+   "title": "ICMR Survey Finds Widespread Vitamin B12 Deficiency in India",
+   "source": "Voice of Healthcare",
+   "feed": "India health news"
+  },
+  {
+   "title": "The Mental Healthcare Act, 2017",
+   "source": "IMPRI Impact and Policy Research Institute",
+   "feed": "India health news"
+  },
+  {
+   "title": "Health Ministry workshop focuses on early detection, contact tracing to curb leprosy transmission",
+   "source": "DD News",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Health camps outside liquor shops in Madhya Pradesh warn of alcohol organ damage - India Today",
+   "source": "India Today",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh: Health screening camps held outside liquor shops after alcohol-related deaths",
+   "source": "ANI News",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Blood Test Before Buying Alcohol? Madhya Pradesh's Unusual Campaign After Liquor Deaths",
+   "source": "NDTV",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Surgical plate in skull helps Indore police identify half-burnt body, crack e-rickshaw driver's murder in MP",
+   "source": "The New Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh man wrongly declared dead by police 4 days ago dies in hospital",
+   "source": "Deccan Herald",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "PCI Pharma Utsav 2026 in Indore Focuses on AMR Awareness",
+   "source": "Voice of Healthcare",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "PCI hosts state-level Pharma Utsav in Indore to spotlight AMR containment and rational medicine use",
+   "source": "Pharmabiz.com",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Before the next peg, a blood test: MP stations doctors outside liquor shops after spate of deaths",
+   "source": "The Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "One more peg? Doctors keep watch as drinkers walk into liquor shops in Madhya Pradesh's Sagar",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "POCSO Act Invoked As Man Held For Marrying And Impregnating Minor In MP",
+   "source": "Rediff.com",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "MP Takes Healthcare to Liquor Shops: Doctors Screen and Counsel Habitual Drinkers in Sagar | Know the Reasons Behind",
+   "source": "Aabkari Times",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Ward boy molests girl in Madhya Pradesh hospital ICU, assault caught on CCTV",
+   "source": "India Today",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "After spurious liquor claimed 20 lives, MP launches health check-up drives at liquor shops to urge drinkers to quit",
+   "source": "Deccan Herald",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Prisoner with cancer denied AIIMS visit. Reason: Police busy in Madhya Pradesh CM’s visit",
+   "source": "The Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "आईआईटीएफ 2026 में केंद्रीय स्वास्थ्य मंत्रालय के स्वास्थ्य मंडप में लगभग 1.5 लाख लोगों की उपस्थिति दर्ज; ‘युवा भारत, स्वस्थ भारत’ के माध्यम से निवारक स्वास्थ्य सेवा और स्वस्थ जीवनशैली को",
+   "source": "pib.gov.in",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "स्वास्थ्य केंद्र पहुंचकर विद्यार्थियों ने सीखी स्वास्थ्य सेवाओं की बारीकियां",
+   "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "स्वास्थ्य शिविर में 7259 लोगों ने कराया इलाज",
+   "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "सेवा भारती का निशुल्क जांच व स्वास्थ्य शिविर",
+   "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "पूरनपुरा में 4 घंटे चला मुफ्त स्वास्थ्य शिविर, 60 से अधिक की जांच",
+   "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  }
+ ],
+ "errors": [],
+ "youtube": {
+  "videos": [
+   {
+    "title": "Hamesha Fit Aur Young Rehne Ke 10 Foods 😍 | #foodfacts #healthfacts #healthtips #healthyfood #viral",
+    "views": 3351305,
+    "likes": 135834,
+    "channel": "IQ Dose07"
+   },
+   {
+    "title": "40 Days vs 4 Months: The Dark Truth Behind Broiler Chicken ⚠️",
+    "views": 2368721,
+    "likes": 96081,
+    "channel": "Jivika "
+   },
+   {
+    "title": "Want Better Digestion? – 5 Foods for a Healthier Liver 🫀🥦 #shorts #liver #shortvideo #health #facts",
+    "views": 1508733,
+    "likes": 15211,
+    "channel": "Sooprs Lifestyle"
+   },
+   {
+    "title": "50+ Age Mein Healthy Rehna Hai? #foodfacts #healthfacts #healthtips #healthyfood #viral",
+    "views": 1393237,
+    "likes": 37336,
+    "channel": "IQ Dose07"
+   },
+   {
+    "title": "पेशाब में जलन और Urinary Health के लिए जाने ये घरेलू नुस्खा #trending #viral #healthy #shorts",
+    "views": 1286052,
+    "likes": 5456,
+    "channel": "Pooja's Home Kitchen"
+   },
+   {
+    "title": "10 Best Winter Foods to Stay Warm & Energetic! 🥶🌽 | Winter Food Facts #shorts #viral #youtubeshorts",
+    "views": 1279865,
+    "likes": 0,
+    "channel": "Factraju96"
+   },
+   {
+    "title": "7 Early Body Warning Signs & Foods to Fix Them Naturally ⚠️🥗 | Health Signs Diet #shorts",
+    "views": 1233279,
+    "likes": 0,
+    "channel": "Prior ur Health"
+   },
+   {
+    "title": "10 Best Winter Foods to Stay Warm & Energetic! 🥶🌽 | Winter Food Facts #shorts #viral",
+    "views": 1213331,
+    "likes": 0,
+    "channel": "Health Key"
+   },
+   {
+    "title": "🧘‍♀️ 4 Powerful Hand Mudras for Health & Meditation | सेहत और शांति का आसान तरीका #mindfulmantra",
+    "views": 1048562,
+    "likes": 5670,
+    "channel": "4 Hand Mudras for Better Health 🧘‍♀️"
+   },
+   {
+    "title": "health tips 💯 true lines ✍️... #new #quotes #motivation #lifeisbutadream yt short video subscribe",
+    "views": 794191,
+    "likes": 1196,
+    "channel": "Charvitha Hanshitha ideas and  vlogs "
+   },
+   {
+    "title": "Natural Foot Care Tips and Easy Bandaging Tricks! 🦶 #footcare #wellness #bandaging #diy #tricks",
+    "views": 692342,
+    "likes": 8907,
+    "channel": "Beamish Look"
+   },
+   {
+    "title": "अदरक + नीबू से जुए गायब? सच जान ले! 😱Anti lice shampoo tips | #shorts #JuKaIlaj#HeadLice #LiceRemova",
+    "views": 650472,
+    "likes": 3339,
+    "channel": "foodflavordr"
+   },
+   {
+    "title": "Urinary Health के लिए जानें ये घरेलू नुस्खा | Amazing Health Tips #trending #viral #health #shorts",
+    "views": 627117,
+    "likes": 2320,
+    "channel": "Explorefood Official"
+   },
+   {
+    "title": "తమలపాకు ఇలా వాడితే నిజంగా స్టామినా పెరుగుతుందా? 😲 #Shorts #HealthTips",
+    "views": 612899,
+    "likes": 14058,
+    "channel": "RGVTV"
+   },
+   {
+    "title": "Hip health👀 #athlete #injury #hipmobility #hips #tips #training #workout #elite #tipsandtricks",
+    "views": 486302,
+    "likes": 7882,
+    "channel": "Grace Yoder"
+   }
+  ],
+  "hashtags": [
+   "healthtips",
+   "healthfacts",
+   "healthylifestyle",
+   "foodfacts",
+   "healthyfood",
+   "desinuskhe",
+   "healthyfoods",
+   "health",
+   "naturalremedies",
+   "homeremedies",
+   "healthyeating",
+   "fitnesstips",
+   "strongbody",
+   "healthawareness",
+   "nutritionfacts"
+  ]
+ },
+ "instagram": null
+}
