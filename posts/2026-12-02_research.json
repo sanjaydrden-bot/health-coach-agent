@@ -1,0 +1,408 @@
+{
+ "trends": [
+  {
+   "q": "மு. க. அழகிரி",
+   "traffic": "200+",
+   "news": [
+    "சென்னை உயர் நீதிமன்றம்; ஒரு நாள் சமூக சேவை செய்ய உத்தரவு",
+    "மு.க.அழகிரியின் மகள் மீதான வங்கி மேலாளரை தாக்கிய வழக்கு ரத்து..!"
+   ]
+  },
+  {
+   "q": "apl apollo share price",
+   "traffic": "500+",
+   "news": [
+    "Tata Steel scraps asset sales to APL Apollo after backlash",
+    "Tatas scrap asset sale to APL Apollo after minority shareholders raise objections"
+   ]
+  },
+  {
+   "q": "weather srinagar",
+   "traffic": "200+",
+   "news": [
+    "22 flights cancelled, several diverted due to poor visibility in Srinagar; air quality hits unprecedented low",
+    "Low visibility forces 12 flight cancellations at Srinagar airport after operations resume"
+   ]
+  },
+  {
+   "q": "प्रधान मंत्री फसल बीमा योजना",
+   "traffic": "500+",
+   "news": [
+    "Fasal Bima: रबी फसलों का बीमा शुरू, 31 दिसंबर तक करें आवेदन",
+    "Dhanbad Rabi Crop Insurance 2026-27: एक रुपये में फसल बीमा"
+   ]
+  },
+  {
+   "q": "december 2",
+   "traffic": "100+",
+   "news": [
+    "Air quality this November the best in last few years: CAQM",
+    "At 'Poor' 284, Delhi Records Cleanest December 1 Air Quality In 7 Years"
+   ]
+  },
+  {
+   "q": "weather shimla",
+   "traffic": "100+",
+   "news": [
+    "Katni shivers at 5.2°C, ‘cold wave’ alert for Shahdol, Jabalpur, Damoh too",
+    "MP Weather: Bhopal at 7.2°C, Cold Wave Alert in 4 Districts"
+   ]
+  },
+  {
+   "q": "அமைச்சர்",
+   "traffic": "1000+",
+   "news": [
+    "“முஸ்லிம் இட ஒதுக்கீட்டை பாஜக ஒருபோதும் ஆதரிக்காது” - மக்களவையில் அமித் ஷா திட்டவட்டம்",
+    "Amitsha Speech | ``ஞானேஷ் இல்லாதப்ப காங்கிரஸ் ஜெயிச்சிடுச்சோ..’’ காங்.,ஐ பிழிந்த அமித்ஷா.."
+   ]
+  },
+  {
+   "q": "இராசி",
+   "traffic": "200+",
+   "news": [
+    "விருச்சிகம் - இன்றைய ராசி பலன் (01.12.2026)",
+    "இன்றைய ராசிப்பலன்-01.12.2026"
+   ]
+  },
+  {
+   "q": "sabastian sawe",
+   "traffic": "200+",
+   "news": [
+    "Sabastian Sawe unable to give injury return date as marathon world record holder focuses on indoor training",
+    "Marathon Historymaker Sawe Must Wait For Next Race"
+   ]
+  },
+  {
+   "q": "చెక్కు",
+   "traffic": "200+",
+   "news": [
+    "echeques: ఇక డిజిటల్‌ చెక్కులు",
+    "RBI: బ్యాంక్ ఖాతాదారులకు RBI గుడ్ న్యూస్.. ఇకపై ఆన్‌లైన్‌లోనే చెక్కుల క్లియెరెన్స్..!"
+   ]
+  }
+ ],
+ "health_trends": [
+  {
+   "q": "weather srinagar",
+   "traffic": "200+",
+   "news": [
+    "22 flights cancelled, several diverted due to poor visibility in Srinagar; air quality hits unprecedented low",
+    "Low visibility forces 12 flight cancellations at Srinagar airport after operations resume"
+   ]
+  },
+  {
+   "q": "december 2",
+   "traffic": "100+",
+   "news": [
+    "Air quality this November the best in last few years: CAQM",
+    "At 'Poor' 284, Delhi Records Cleanest December 1 Air Quality In 7 Years"
+   ]
+  },
+  {
+   "q": "weather shimla",
+   "traffic": "100+",
+   "news": [
+    "Katni shivers at 5.2°C, ‘cold wave’ alert for Shahdol, Jabalpur, Damoh too",
+    "MP Weather: Bhopal at 7.2°C, Cold Wave Alert in 4 Districts"
+   ]
+  },
+  {
+   "q": "sabastian sawe",
+   "traffic": "200+",
+   "news": [
+    "Sabastian Sawe unable to give injury return date as marathon world record holder focuses on indoor training",
+    "Marathon Historymaker Sawe Must Wait For Next Race"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "India extends public health support to Venezuela with anti-rabies vaccine consignment",
+   "source": "News On AIR",
+   "feed": "India health news"
+  },
+  {
+   "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
+   "source": "The Guardian",
+   "feed": "India health news"
+  },
+  {
+   "title": "India expands medical, nursing and allied health workforce to boost equitable access to specialised care",
+   "source": "DD News",
+   "feed": "India health news"
+  },
+  {
+   "title": "India Needs Nearly Double Hospital Beds To Achieve Universal Health Coverage: AHPI Chief",
+   "source": "BW Healthcare World",
+   "feed": "India health news"
+  },
+  {
+   "title": "India Advances Towards UNAIDS 95-95-95 Targets, Records 60.6% Decline in New HIV Infections and 89.1% Drop in AIDS-Related Deaths Since 2010",
+   "source": "www.pib.gov.in",
+   "feed": "India health news"
+  },
+  {
+   "title": "Where India’s INR 8.37 lakh crore health spend actually lands",
+   "source": "Medical Buyer",
+   "feed": "India health news"
+  },
+  {
+   "title": "Why India must care for its family caregivers",
+   "source": "India Development Review",
+   "feed": "India health news"
+  },
+  {
+   "title": "Zarna Garg opens up about using weight-loss drugs: Indian-origin comedian dicusses food noise, medication",
+   "source": "The Times of India",
+   "feed": "India health news"
+  },
+  {
+   "title": "India Nears UNAIDS Targets As HIV Infections Fall 60.6%, AIDS Related Deaths Drop 89%",
+   "source": "NDTV",
+   "feed": "India health news"
+  },
+  {
+   "title": "AI mental health chatbots in India show safety gaps, NIMHANS says",
+   "source": "YourStory.com",
+   "feed": "India health news"
+  },
+  {
+   "title": "TN, Telangana, Karnataka among 10 states recognised for their HIV response",
+   "source": "The New Indian Express",
+   "feed": "India health news"
+  },
+  {
+   "title": "India's life expectancy rises to 72.5 years, gains 3.2 years in a decade: UNDP report",
+   "source": "India Today",
+   "feed": "India health news"
+  },
+  {
+   "title": "English Releases",
+   "source": "pib.gov.in",
+   "feed": "India health news"
+  },
+  {
+   "title": "PM Modi Extends Birthday Wishes to JP Nadda, Hails His Role in Strengthening India’s Healthcare Infrastructure",
+   "source": "DD News",
+   "feed": "India health news"
+  },
+  {
+   "title": "An Alaska businessman challenged a divorce ruling that gave his former wife 60% of their marital estate,",
+   "source": "The Times of India",
+   "feed": "India health news"
+  },
+  {
+   "title": "Health camps outside liquor shops in Madhya Pradesh warn of alcohol organ damage - India Today",
+   "source": "India Today",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Blood Test Before Buying Alcohol? Madhya Pradesh's Unusual Campaign After Liquor Deaths",
+   "source": "NDTV",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Surgical plate in skull helps Indore police identify half-burnt body, crack e-rickshaw driver's murder in MP",
+   "source": "The New Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh man wrongly declared dead by police 4 days ago dies in hospital",
+   "source": "Deccan Herald",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "PCI Pharma Utsav 2026 in Indore Focuses on AMR Awareness",
+   "source": "Voice of Healthcare",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "One more peg? Doctors keep watch as drinkers walk into liquor shops in Madhya Pradesh's Sagar",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "POCSO Act Invoked As Man Held For Marrying And Impregnating Minor In MP",
+   "source": "Rediff.com",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "MP Takes Healthcare to Liquor Shops: Doctors Screen and Counsel Habitual Drinkers in Sagar | Know the Reasons Behind",
+   "source": "Aabkari Times",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Upset over complaint on CM Helpline Indore school principal threatens to fail student suspended",
+   "source": "The Week",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Doctors sit outside liquor shops to counsel drinkers in Madhya Pradesh district",
+   "source": "India Today",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "India highway tragedy: 26 dead after truck crashes onto passenger bus",
+   "source": "Gulf News",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "27 killed, 12 injured as dumper truck overturns onto passenger bus in Madhya Pradesh's Satna",
+   "source": "The New Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Bhopal reports 6,000 TB cases, highest treatment burden in MP",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "At least 26 dead as dumper overturns onto bus after collision in MP's Satna",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "UNGA81 में भारत ने स्वास्थ्य क्षेत्र में प्रगति को रेखांकित किया, सार्वभौमिक स्वास्थ्य कवरेज और रोग उन्मूलन पर दिया जोर",
+   "source": "DD News",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "प्रजनन स्वास्थ्य और सुरक्षित मातृत्व के बारे में ज्ञान से खुद को लैस करना।",
+   "source": "Vietnam.vn",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "स्वास्थ्य उपकेंद्रों पर स्वास्थ्य गतिविधियां आयोजित",
+   "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "जेएमआरपीएल ने साना रामपिया, हेमगिर, ओडिशा में निःशुल्क विशेषज्ञ स्वास्थ्य शिविर का आयोजन किया",
+   "source": "Industry Odisha",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "भारत पहली बार 'उच्च मानव विकास' श्रेणी में हुआ शामिल: UNDP",
+   "source": "UN News",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "तमिलनाडु के मुख्यमंत्री जोसेफ विजय ने वरिष्ठ नागरिक स्वास्थ्य बीमा योजना शुरू की",
+   "source": "News On AIR",
+   "feed": "Hindi health"
+  }
+ ],
+ "errors": [],
+ "youtube": {
+  "videos": [
+   {
+    "title": "50+ Age Mein Healthy Rehna Hai? #foodfacts #healthfacts #healthtips #healthyfood #viral",
+    "views": 1959494,
+    "likes": 47236,
+    "channel": "IQ Dose07"
+   },
+   {
+    "title": "Natural Foot Care Tips and Easy Bandaging Tricks! 🦶 #footcare #wellness #bandaging #diy #tricks",
+    "views": 1886430,
+    "likes": 25466,
+    "channel": "Beamish Look"
+   },
+   {
+    "title": "10 Best Winter Foods to Stay Warm & Energetic! 🥶🌽 | Winter Food Facts #shorts #viral #youtubeshorts",
+    "views": 1739151,
+    "likes": 0,
+    "channel": "Factraju96"
+   },
+   {
+    "title": "1000 நாட்கள்...NO SUGAR....ஒரு ஆய்வின் அதிர்ச்சி முடிவு! | No Sugar  | Health Tips",
+    "views": 1648242,
+    "likes": 3941,
+    "channel": "NewsTamil 24X7"
+   },
+   {
+    "title": "health tips 💯 true lines ✍️... #new #quotes #motivation #lifeisbutadream yt short video subscribe",
+    "views": 1287005,
+    "likes": 2169,
+    "channel": "Charvitha Hanshitha ideas and  vlogs "
+   },
+   {
+    "title": "നിങ്ങളുടെ Lungs ഹെൽത്തി ആണോ? #lungs #healthtips #dranjalykm #shorts",
+    "views": 1282694,
+    "likes": 13145,
+    "channel": "DR.ANJALY K M"
+   },
+   {
+    "title": "10 Best Winter Foods to Stay Warm & Energetic! 🥶🌽 | Winter Food Facts #shorts #viral",
+    "views": 1219785,
+    "likes": 0,
+    "channel": "Health Key"
+   },
+   {
+    "title": "HEALTHY | HEALUCK |    #SeniorHealth #HomeCare #Healuck #BunionCorrector #Bunion #bunion",
+    "views": 1074132,
+    "likes": 5118,
+    "channel": "Healuck Wellness"
+   },
+   {
+    "title": "Haircare routine for dry frizzy hair 👩🏻‍🦱🤍| #haircare  #haircareroutine",
+    "views": 904108,
+    "likes": 22850,
+    "channel": "Aayushhi Rana"
+   },
+   {
+    "title": "Basi Chawal Garam Karke Khane Se Kya Hota Hai?",
+    "views": 810989,
+    "likes": 24921,
+    "channel": "Decode with Vvk"
+   },
+   {
+    "title": "తమలపాకు ఇలా వాడితే నిజంగా స్టామినా పెరుగుతుందా? 😲 #Shorts #HealthTips",
+    "views": 762949,
+    "likes": 16978,
+    "channel": "RGVTV"
+   },
+   {
+    "title": "Important Acupressure Points | Health Tips #healthtips #acupressure #education #healthyeating",
+    "views": 609007,
+    "likes": 1601,
+    "channel": "Pure natural things "
+   },
+   {
+    "title": "Hip health👀 #athlete #injury #hipmobility #hips #tips #training #workout #elite #tipsandtricks",
+    "views": 533274,
+    "likes": 8670,
+    "channel": "Grace Yoder"
+   },
+   {
+    "title": "Fruit Tips Everyone Should Know Before Eating",
+    "views": 397482,
+    "likes": 6756,
+    "channel": "Paws Guardian"
+   },
+   {
+    "title": "शरीर की थकान दूर करने का देसी नुस्खा? 🥛 गर्म दूध में मिलाएं ये 4 चीजें | Dr. Subhash Goyal #shorts",
+    "views": 349494,
+    "likes": 2994,
+    "channel": "The Anmol Family"
+   }
+  ],
+  "hashtags": [
+   "healthtips",
+   "foodfacts",
+   "nutritionfacts",
+   "healthfacts",
+   "healthyeating",
+   "wellness",
+   "healthylifestyle",
+   "winterfoods",
+   "winterdiet",
+   "healthywinterfoods",
+   "winterspecial",
+   "indianfoods",
+   "healthbenefits",
+   "hindishorts",
+   "healthkey"
+  ]
+ },
+ "instagram": null
+}
