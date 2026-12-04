@@ -1,0 +1,21 @@
+{
+  "name": "insulin_teaser",
+  "title": "Insulin Resistance kya hai? | Series Coming Soon | The Health Coach",
+  "scenes": [
+    {"voice": "क्या आपके शरीर में एक ऐसी समस्या हो सकती है, जो धीरे-धीरे आपकी मेटाबॉलिक हेल्थ को प्रभावित कर रही हो?",
+     "queries": ["3d human body anatomy", "human body", "belly fat"],
+     "title": "INSULIN RESISTANCE"},
+    {"voice": "इंसुलिन रेजिस्टेंस में शरीर की कोशिकाएँ इंसुलिन के प्रति कम प्रतिक्रिया देने लगती हैं।",
+     "queries": ["cells 3d", "blood cells", "cell"],
+     "title": "CELLS vs INSULIN"},
+    {"voice": "इसका संबंध पेट के आसपास बढ़ती चर्बी, प्री-डायबिटीज, टाइप 2 डायबिटीज, फैटी लिवर और PCOS जैसी स्थितियों से हो सकता है।",
+     "queries": ["human anatomy 3d", "metabolism", "blood sugar"],
+     "pops": ["BELLY FAT", "PRE-DIABETES", "TYPE 2 DIABETES", "FATTY LIVER", "PCOS"], "pops_from": 0.25},
+    {"voice": "लेकिन सवाल है—आखिर यह समस्या होती क्यों है? इसके संकेत क्या हैं? और इसे सुधारने के लिए क्या किया जा सकता है?",
+     "queries": ["liver anatomy", "human organs 3d", "pancreas"],
+     "pops": ["WHY?", "SIGNS?", "SOLUTION?"], "pops_from": 0.15},
+    {"voice": "इन सभी सवालों के जवाब लेकर आ रही है इंसुलिन रेजिस्टेंस पर हमारी खास वीडियो सीरीज। जुड़े रहिए The Health Coach के साथ।",
+     "queries": ["medical background", "dna", "blue science background"],
+     "end": true, "title": "INSULIN RESISTANCE SERIES", "sub": "COMING SOON"}
+  ]
+}
