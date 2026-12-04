@@ -53,6 +53,10 @@ def main():
             m.cmd_generate(force=True)
         elif task == "performance":
             m.cmd_performance()
+        elif task == "sample_video" and os.environ.get("SCRIPT", "").strip().endswith(".json"):
+            import scene_video
+            scene_video.from_file(os.environ["SCRIPT"].strip())
+            return
         elif task == "sample_video":
             parts = m.parse_script(os.environ.get("SCRIPT", ""))
             out = os.path.join(m.OUT, "sample_" + time.strftime("%Y-%m-%d_%H%M") + ".mp4")
