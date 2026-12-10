@@ -276,6 +276,7 @@ Reply with ONLY this JSON, nothing else:
   "why_today": "one short line in Hinglish: why this topic today, naming the trend or news it came from",
   "source": "the exact research headline or trend you used, or 'season' if none",
   "poster_title": "catchy title, max 7 words",
+  "poster_subtitle": "one short supporting line in Hinglish Roman, max 9 words, ending with a colon, e.g. Thand mein immunity ke liye aasaan upay:",
   "points": ["tip 1, max 8 words", "tip 2, max 8 words", "tip 3, max 8 words"],
   "caption": "full caption text without hashtags",
   "hashtags": "#tag1 #tag2 ...",
@@ -529,77 +530,97 @@ def find_logo():
     return None
 
 
+NAVY_P = (12, 35, 64)
+LIME = (132, 204, 22)
+LIME_T = (163, 230, 53)
+STRIP = (232, 242, 252)
+LINK_BLUE = (30, 111, 160)
+
+
+def _brand_badge(img, d, x1, y0):
+    """Upar-right safed patti: logo ka icon + THE HEALTH COACH + Health • Fitness • Nutrition."""
+    f1, f2 = font(True, 27), font(False, 21)
+    l1, l2 = "THE HEALTH COACH", "Health \u2022 Fitness \u2022 Nutrition"
+    tw = max(d.textlength(l1, font=f1), d.textlength(l2, font=f2))
+    logo = find_logo()
+    icon = None
+    if logo:
+        icon = logo.crop((int(logo.width * 0.25), 0, int(logo.width * 0.75), int(logo.height * 0.62)))
+        icon.thumbnail((90, 74), Image.LANCZOS)
+    iw = (icon.width + 20) if icon else 0
+    x0 = int(x1 - (tw + iw + 44))
+    d.rounded_rectangle([x0, y0, x1, y0 + 92], 22, fill="white")
+    if icon:
+        img.paste(icon, (x0 + 16, y0 + (92 - icon.height) // 2), icon)
+    tx = x0 + 16 + iw
+    d.text((tx, y0 + 18), l1, font=f1, fill=NAVY_P)
+    d.text((tx, y0 + 56), l2, font=f2, fill=LINK_BLUE)
+
+
 def make_poster(data, photo_path, out_path):
-    img = Image.new("RGB", (W, H), CREAM)
-    d = ImageDraw.Draw(img)
-    PH = 600
+    """Purane posts jaisa look: upar badi photo, neeche navy panel, safed heading, hari tick points, halki neeli footer patti."""
+    img = Image.new("RGB", (W, H), NAVY_P)
+    PH = 960
     ph = None
     if photo_path:
         try:
-            ph = ImageOps.fit(Image.open(photo_path).convert("RGB"), (W, PH), Image.LANCZOS)
+            ph = ImageOps.fit(Image.open(photo_path).convert("RGB"), (W, PH), Image.LANCZOS, centering=(0.5, 0.4))
         except Exception as e:
             log(f"Photo nahi khuli, rangeen background lagega: {e}")
     if ph is not None:
         img.paste(ph, (0, 0))
-    else:  # fallback: energetic gradient
+    else:
+        d0 = ImageDraw.Draw(img)
         for y in range(PH):
             t = y / PH
-            d.line([(0, y), (W, y)], fill=tuple(int(GREEN[i] * (1 - t) + ORANGE[i] * t) for i in range(3)))
-    logo = find_logo()
-    # brand chip top-left (sirf tab jab logo na ho)
-    fb = font(True, 30)
-    if not logo:
-        chip = "THE HEALTH COACH"
-        cw = d.textlength(chip, font=fb)
-        d.rounded_rectangle([40, 36, 40 + cw + 44, 92], 28, fill=DARK)
-        d.text((62, 44), chip, font=fb, fill="white")
-    # "today's tip" badge
-    fbad = font(True, 32)
-    badge = "AAJ KA HEALTH TIP"
-    bw = d.textlength(badge, font=fbad)
-    d.rounded_rectangle([60, PH - 34, 60 + bw + 56, PH + 34], 34, fill=ORANGE)
-    d.text((88, PH - 24), badge, font=fbad, fill="white")
-    # title (auto-size)
-    y = PH + 70
-    for size in (82, 74, 66, 58, 52):
+            d0.line([(0, y), (W, y)], fill=tuple(int(GREEN[i] * (1 - t) + NAVY_P[i] * t) for i in range(3)))
+    # photo se navy mein dheere-dheere fade
+    FADE0, FADE = 520, 300
+    mask = Image.new("L", (1, H))
+    for y in range(H):
+        mask.putpixel((0, y), 0 if y < FADE0 else min(255, int((y - FADE0) / FADE * 255)))
+    img = Image.composite(Image.new("RGB", (W, H), NAVY_P), img, mask.resize((W, H)))
+    d = ImageDraw.Draw(img)
+    _brand_badge(img, d, W - 36, 40)
+    # text block neeche se upar fit karo
+    FOOT = 120
+    pts = [p for p in (data.get("points") or [])[:3] if p]
+    sub = (data.get("poster_subtitle") or "").strip()
+    fp, fs = font(False, 32), font(False, 30)
+    for size in (68, 62, 56, 50):
         ft = font(True, size)
-        lines = wrap(d, data["poster_title"], ft, W - 130)
-        if len(lines) <= 2:
+        tl = wrap(d, data["poster_title"], ft, W - 100)
+        if len(tl) <= 2:
             break
-    for ln in lines[:3]:
-        d.text((64, y), ln, font=ft, fill=DARK)
-        y += int(size * 1.15)
-    d.rectangle([64, y + 14, 200, y + 22], fill=GREEN)
-    y += 56
-    # points
-    fp = font(False, 40)
-    for pt in data["points"][:3]:
-        d.ellipse([64, y + 4, 112, y + 52], fill=GREEN)
-        d.line([(76, y + 29), (86, y + 40), (101, y + 17)], fill="white", width=6)
-        pl = wrap(d, pt, fp, W - 210)
-        for i, ln in enumerate(pl[:2]):
-            d.text((136, y + i * 50), ln, font=fp, fill=(31, 41, 55))
-        y += 50 * min(len(pl), 2) + 30
-    # footer
-    FH = 165
-    d.rectangle([0, H - FH, W, H], fill=DARK)
-    d.rectangle([0, H - FH, W, H - FH + 8], fill=ORANGE)
-    f1, f2 = font(True, 40), font(False, 30)
-    site = C("WEBSITE", "thehealthcoach.in")
-    if logo:  # logo safed card pe, footer ke left mein
-        lg = logo.copy()
-        lg.thumbnail((380, 122), Image.LANCZOS)
-        cx, cy = 40, H - FH + 20
-        d.rounded_rectangle([cx, cy, cx + lg.width + 28, cy + lg.height + 16], 16, fill="white")
-        img.paste(lg, (cx + 14, cy + 8), lg)
-        d.text((cx + lg.width + 52, H - FH + 72), site, font=f2, fill=(203, 213, 225))
+    tl = tl[:3]
+    plines = [wrap(d, p, fp, W - 150)[:2] for p in pts]
+    block = len(tl) * int(size * 1.18) + (56 if sub else 10) + sum(44 * len(pl) + 10 for pl in plines)
+    y = max(PH - 160, H - FOOT - 40 - block)
+    for ln in tl:
+        d.text((50, y), ln, font=ft, fill="white")
+        y += int(size * 1.18)
+    if sub:
+        d.text((50, y + 8), wrap(d, sub, fs, W - 100)[0], font=fs, fill=LIME_T)
+        y += 64
     else:
-        d.text((64, H - FH + 34), "The Health Coach", font=f1, fill="white")
-        d.text((64, H - FH + 84), site, font=f2, fill=(203, 213, 225))
-    call = "Call / WhatsApp"
+        y += 18
+    for pl in plines:
+        d.ellipse([50, y + 6, 80, y + 36], fill=LIME)
+        d.line([(57, y + 21), (63, y + 28), (74, y + 14)], fill=NAVY_P, width=4)
+        for i, ln in enumerate(pl):
+            d.text((98, y + i * 44), ln, font=fp, fill="white")
+        y += 44 * len(pl) + 10
+    # footer: sirf number (doctor ka naam nahi)
+    fy = H - FOOT
+    d.rectangle([0, fy, W, H], fill=STRIP)
+    d.rectangle([0, fy, W, fy + 8], fill=LIME)
+    f1, f2 = font(True, 32), font(False, 28)
     num = C("PHONE", "8982264044")
-    d.text((W - 56 - d.textlength(call, font=f2), H - FH + 34), call, font=f2, fill=(203, 213, 225))
-    d.text((W - 56 - d.textlength(num, font=f1), H - FH + 72), num, font=f1, fill=ORANGE)
+    city = C("CITY", "Indore")
+    l1 = f"Call / WhatsApp: {num}  |  {city}"
+    l2 = f"@{C('IG_HANDLE', 'thehealthcoach03')}  \u2022  {C('WEBSITE', 'thehealthcoach.in')}"
+    d.text(((W - d.textlength(l1, font=f1)) / 2, fy + 24), l1, font=f1, fill=NAVY_P)
+    d.text(((W - d.textlength(l2, font=f2)) / 2, fy + 70), l2, font=f2, fill=LINK_BLUE)
     img.save(out_path, "JPEG", quality=93)
     return out_path
 
