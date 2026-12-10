@@ -34,6 +34,7 @@ jobs:
       SCHEDULE: ${{ github.event.schedule }}
       CONFIG_INI: ${{ secrets.CONFIG_INI }}
       YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+      MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
       SCRIPT: ${{ github.event.inputs.script }}
     steps:
       - uses: actions/checkout@v4
