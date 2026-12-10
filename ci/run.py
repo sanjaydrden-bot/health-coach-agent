@@ -17,6 +17,13 @@ def write_secrets():
     cfg = os.environ.get("CONFIG_INI", "").strip()
     if not cfg:
         sys.exit("CONFIG_INI secret khali hai - GitHub Settings > Secrets mein daalein")
+    for key in ("MAKE_WEBHOOK_URL",):  # alag GitHub secret se aane wali setting
+        val = os.environ.get(key, "").strip()
+        if val and key.lower() not in cfg.lower():
+            if "[settings]" in cfg:
+                cfg = cfg.replace("[settings]", f"[settings]\n{key} = {val}", 1)
+            else:
+                cfg = f"[settings]\n{key} = {val}\n" + cfg
     open(os.path.join(ROOT, "config.ini"), "w", encoding="utf-8").write(cfg + "\n")
     tok = os.environ.get("YOUTUBE_TOKEN", "").strip()
     if tok:
