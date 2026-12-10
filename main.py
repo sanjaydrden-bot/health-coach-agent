@@ -1118,6 +1118,30 @@ def meta_ready():
     return bool(C("PAGE_ACCESS_TOKEN") and C("FB_PAGE_ID"))
 
 
+def make_ready():
+    return bool(C("MAKE_WEBHOOK_URL"))
+
+
+def publish_via_make(row, caption, poster):
+    """Meta judne tak: Make.com webhook ko post bhejo, Make wahan se FB Page + Instagram par daalta hai."""
+    import glob
+    if not os.path.exists(poster):
+        raise RuntimeError("poster file nahi mili")
+    car = sorted(glob.glob(os.path.join(OUT, f"{row.get('date', '')}_c*.jpg")),
+                 key=lambda x: int(re.search(r"_c(\d+)\.jpg$", x).group(1)))
+    payload = {
+        "date": row.get("date", ""),
+        "title": row.get("title") or row.get("topic", ""),
+        "caption": caption,
+        "image_url": carousel_links([poster])[0],
+        "carousel_urls": carousel_links(car) if len(car) >= 2 else [],
+    }
+    r = requests.post(C("MAKE_WEBHOOK_URL"), json=payload, timeout=60)
+    if r.status_code >= 300:
+        raise RuntimeError(f"Make webhook {r.status_code}: {r.text[:120]}")
+    return payload["image_url"]
+
+
 def upload_unpublished_photo(path):
     with open(path, "rb") as f:
         j = graph("POST", f"{C('FB_PAGE_ID')}/photos",
@@ -1699,8 +1723,19 @@ def cmd_publish():
         poster = os.path.join(OUT, f"{row.get('date', '')}.jpg")
         want_fb = C("POST_TO_FACEBOOK", "yes").lower() == "yes" and not fb_id
         want_ig = C("POST_TO_INSTAGRAM", "yes").lower() == "yes" and not ig_id
+        posted_any = False
         if (want_fb or want_ig) and not meta_ready():
-            skipped.append("FB/IG (Meta connect baaki)")
+            if make_ready():
+                try:
+                    publish_via_make(row, cap, poster)
+                    posted_any = True
+                    fb_id = fb_id or "make"
+                    ig_id = ig_id or "make"
+                    log("Make.com ko bhej diya (FB + Instagram)")
+                except Exception as e:
+                    errors.append(f"Make: {e}")
+            else:
+                skipped.append("FB/IG jude nahi (Make/Meta connect karein)")
             want_fb = want_ig = False
         vfile = os.path.join(OUT, f"{row.get('date', '')}.mp4")
         clone_id = ""
@@ -1710,6 +1745,7 @@ def cmd_publish():
             if want_fb:
                 try:
                     fb_id = publish_facebook_video(vfile, cap)
+                    posted_any = True
                     log(f"Facebook pe clone video post: {fb_id}")
                 except Exception as e:
                     errors.append(f"FB video: {e}")
@@ -1717,6 +1753,7 @@ def cmd_publish():
                 try:
                     st = hg("GET", f"/v3/videos/{clone_id}")
                     ig_id = publish_instagram_reel(st.get("captioned_video_url") or st["video_url"], cap)
+                    posted_any = True
                     log(f"Instagram Reel post: {ig_id}")
                 except Exception as e:
                     errors.append(f"IG reel: {e}")
@@ -1730,6 +1767,7 @@ def cmd_publish():
         if want_fb:
             try:
                 fb_id = publish_facebook(pid, cap)
+                posted_any = True
                 log(f"Facebook pe post ho gaya: {fb_id}")
             except Exception as e:
                 errors.append(f"FB: {e}")
@@ -1740,12 +1778,14 @@ def cmd_publish():
             if C("CAROUSEL_ON_IG", "yes").lower() == "yes" and len(car) >= 3:
                 try:
                     ig_id = ig_carousel(carousel_links(car), cap)
+                    posted_any = True
                     log(f"Instagram pe carousel post ho gaya: {ig_id}")
                 except Exception as e:
                     log(f"Carousel nahi gaya ({str(e)[:80]}), single poster bhej rahe hain")
             if not ig_id:
                 try:
                     ig_id = publish_instagram(photo_url(pid), cap)
+                    posted_any = True
                     log(f"Instagram pe post ho gaya: {ig_id}")
                 except Exception as e:
                     errors.append(f"IG: {e}")
@@ -1756,6 +1796,7 @@ def cmd_publish():
                 if not os.path.exists(video):
                     raise RuntimeError("video file nahi mili")
                 yt_id = publish_youtube(video, row.get("title") or row.get("topic", ""), cap)
+                posted_any = True
                 log(f"YouTube pe upload ho gaya: {yt_id}")
                 try:
                     record_posted(row, yt_id)
@@ -1763,9 +1804,14 @@ def cmd_publish():
                     pass
             except Exception as e:
                 errors.append(f"YT: {e}")
-        status = ("POSTED " + dt.datetime.now().strftime("%d-%m %H:%M")) if not errors else ("ERROR - " + " | ".join(errors))
-        if skipped and not errors:
-            status += "  (skip: " + ", ".join(skipped) + ")"
+        if errors:
+            status = "ERROR - " + " | ".join(errors)
+        elif posted_any:
+            status = "POSTED " + dt.datetime.now().strftime("%d-%m %H:%M")
+            if skipped:
+                status += "  (skip: " + ", ".join(skipped) + ")"
+        else:
+            status = "NOT POSTED - " + (", ".join(skipped) or "kahin bhejne layak platform nahi")
         sheet("update", row=r, status=status, fb_id=fb_id, ig_id=ig_id, yt_id=yt_id)
         log(f"Row {r}: {status}")
         results.append((not errors, status))
@@ -1790,6 +1836,7 @@ def cmd_test():
     chk("Photos", lambda: "(key nahi hai, rangeen background use hoga)" if not (C("PIXABAY_API_KEY") or C("PEXELS_API_KEY")) else
         "-> " + ("photo mil gayi" if get_photo("yoga") else "photo nahi mili, key check karein"))
     chk("Facebook Page", lambda: "(abhi connect nahi, baad mein)" if not meta_ready() else "-> " + graph("GET", C("FB_PAGE_ID"), params={"fields": "name"})["name"])
+    chk("Make.com", lambda: "-> webhook set" if make_ready() else "(set nahi)")
     chk("Instagram", lambda: "(abhi connect nahi, baad mein)" if not meta_ready() else "-> @" + graph("GET", C("IG_USER_ID"), params={"fields": "username"})["username"])
     chk("YouTube", lambda: "-> login OK" if youtube_client() else "")
     chk("HeyGen clone", lambda: "(abhi set nahi, poster video banenge)" if not heygen_ready() else
