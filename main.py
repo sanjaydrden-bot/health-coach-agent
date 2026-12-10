@@ -281,7 +281,8 @@ Reply with ONLY this JSON, nothing else:
   "caption": "full caption text without hashtags",
   "hashtags": "#tag1 #tag2 ...",
   "carousel": [{{"title": "slide heading in Hinglish Roman, max 6 words", "text": "1-2 short lines in Hinglish Roman, max 22 words"}}, "... EXACTLY 4 slides that teach the topic step by step (for MYTH style: myth, why people believe it, the real fact, what to do; for RECIPE style: ingredients, method, when to eat, extra tip)"],
-  "photo_query": "2-4 English words to search a bright, positive stock photo (no doctors, no medicines, no sick people)",
+  "photo_query": "3-5 English words naming the EXACT main thing the poster talks about, so the photo clearly matches the title (e.g. kadha post -> 'ginger tea cup', walking post -> 'woman walking park', papaya post -> 'papaya fruit sliced'). Bright and positive; no doctors, no medicines, no sick people",
+  "photo_queries": ["2 more alternative English searches for the SAME main subject, 2-4 words each"],
   "scenes": {{"hook": "on-screen HOOK question in Hinglish Roman, max 10 words, e.g. Kya aapka bhi subah pet saaf nahi hota?", "problem": "on-screen PROBLEM line that names the viewer's pain, max 10 words, e.g. Constipation ki wajah se aap pareshan hain?", "solution": "on-screen SOLUTION line with the key tips, max 14 words, e.g. Fiber, adequate water aur physical activity par dhyan dein.", "cta": "Aise hi health tips ke liye The Health Coach ko subscribe karein, aur consultation ke liye DM karein."}},
   "video_script": "a 25-35 second SPOKEN script (60-85 words) in natural Hinglish written in Roman letters, in EXACTLY this order: 1) HOOK - the hook question, 2) PROBLEM - relate to the viewer's pain, 3) SOLUTION - the 3 tips in simple words, 4) CTA - Aise hi health tips ke liye The Health Coach ko subscribe karein, aur consultation ke liye DM karein. No emojis, no hashtags, no headings.",
   "voice_parts": ["spoken HOOK part", "spoken PROBLEM part", "spoken SOLUTION part", "spoken CTA part"],
@@ -436,42 +437,113 @@ def _save_photo(url, pid):
     return path
 
 
-def get_photo(query):
-    used = set(load_history()["photos"])
-    queries = (query, "healthy lifestyle", "healthy food fresh")
+def _photo_candidates(q, used):
+    """Ek search se photos ki list (relevance order mein, random nahi)."""
+    out = []
     pix = C("PIXABAY_API_KEY")
     if pix:
-        for q in queries:
-            try:
-                r = requests.get("https://pixabay.com/api/", params={
-                    "key": pix, "q": q, "image_type": "photo", "orientation": "horizontal",
-                    "safesearch": "true", "per_page": 30, "min_width": 1200}, timeout=60)
-                hits = [x for x in r.json().get("hits", []) if f"pb{x['id']}" not in used]
-                random.shuffle(hits)
-                for x in hits[:4]:
-                    for key in ("largeImageURL", "webformatURL"):
-                        try:
-                            return _save_photo(x[key], f"pb{x['id']}")
-                        except Exception as e:
-                            log(f"Pixabay photo skip: {str(e)[:80]}")
-            except Exception as e:
-                log(f"Pixabay issue: {e}")
+        try:
+            r = requests.get("https://pixabay.com/api/", params={
+                "key": pix, "q": q, "image_type": "photo", "orientation": "horizontal",
+                "safesearch": "true", "per_page": 20, "min_width": 1200, "order": "popular"}, timeout=60)
+            for x in r.json().get("hits", [])[:6]:
+                if f"pb{x['id']}" not in used:
+                    out.append({"id": f"pb{x['id']}", "full": x.get("largeImageURL") or x["webformatURL"],
+                                "small": x["webformatURL"], "text": x.get("tags", "")})
+        except Exception as e:
+            log(f"Pixabay issue: {e}")
     pex = C("PEXELS_API_KEY")
     if pex:
-        for q in queries:
-            try:
-                r = requests.get("https://api.pexels.com/v1/search",
-                                 params={"query": q, "per_page": 20, "orientation": "landscape"},
-                                 headers={"Authorization": pex}, timeout=60)
-                photos = [p for p in r.json().get("photos", []) if p["id"] not in used]
-                random.shuffle(photos)
-                for p in photos[:3]:
-                    try:
-                        return _save_photo(p["src"]["large2x"], p["id"])
-                    except Exception as e:
-                        log(f"Pexels photo skip: {str(e)[:80]}")
-            except Exception as e:
-                log(f"Pexels issue: {e}")
+        try:
+            r = requests.get("https://api.pexels.com/v1/search",
+                             params={"query": q, "per_page": 10, "orientation": "landscape"},
+                             headers={"Authorization": pex}, timeout=60)
+            for p in r.json().get("photos", [])[:5]:
+                if p["id"] not in used:
+                    out.append({"id": p["id"], "full": p["src"]["large2x"], "small": p["src"]["medium"],
+                                "text": p.get("alt", "")})
+        except Exception as e:
+            log(f"Pexels issue: {e}")
+    return out
+
+
+def _word_score(c, words):
+    t = c["text"].lower()
+    return sum(1 for w in words if w in t)
+
+
+def _ai_pick_photo(cands, subject):
+    """Gemini ko photos dikha ke poochho: kaunsi photo topic se sach mein match karti hai."""
+    import base64
+    parts, shown = [], []
+    for c in cands[:8]:
+        try:
+            r = requests.get(c["small"], timeout=40, headers=UA)
+            if r.status_code == 200 and len(r.content) > 3000:
+                parts.append({"text": f"Photo {len(shown) + 1}:"})
+                parts.append({"inline_data": {"mime_type": "image/jpeg",
+                                              "data": base64.b64encode(r.content).decode()}})
+                shown.append(c)
+        except Exception:
+            pass
+    if not shown:
+        return None
+    parts.append({"text": (f"A health poster is about: {subject}\n"
+                           "Which photo clearly shows this exact subject, so a viewer instantly connects it to the "
+                           "title? Reject photos of a different thing (e.g. tea bags for a kadha/drink post), dark or "
+                           "gloomy photos, sick people, doctors, medicines. Reply with ONLY the photo number, "
+                           "or 0 if none of them fits.")})
+    key = C("GEMINI_API_KEY")
+    for m in gemini_models():
+        if m in DEAD_MODELS or m.startswith("gemma"):
+            continue
+        try:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent"
+            r = requests.post(url, json={"contents": [{"parts": parts}], "generationConfig": {"temperature": 0}},
+                              headers={"x-goog-api-key": key}, timeout=120)
+            if r.status_code != 200:
+                continue
+            txt = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
+            n = int((re.findall(r"\d+", txt) or ["0"])[0])
+            log(f"Photo check ({m}): {n} / {len(shown)}")
+            return shown[n - 1] if 1 <= n <= len(shown) else "none"
+        except Exception as e:
+            log(f"Photo check issue: {str(e)[:80]}")
+    return None
+
+
+def get_photo(query, alts=None, subject=""):
+    used = set(load_history()["photos"])
+    queries = [q for q in [query] + list(alts or []) if q and isinstance(q, str)]
+    subject = subject or query
+    words = [w for w in re.findall(r"[a-z]+", " ".join(queries).lower()) if len(w) > 2]
+    cands, seen = [], set()
+    for q in queries[:3]:
+        for c in _photo_candidates(q, used):
+            if c["id"] not in seen:
+                seen.add(c["id"]); cands.append(c)
+    # pehle wo photos jinke tags mein topic ke shabd hain
+    cands.sort(key=lambda c: -_word_score(c, words))
+    pick = _ai_pick_photo(cands, subject) if cands else None
+    order = []
+    if isinstance(pick, dict):
+        order = [pick] + [c for c in cands if c is not pick]
+    elif pick is None:  # AI check nahi chala to tag-match wali photo
+        order = [c for c in cands if _word_score(c, words) > 0] or cands
+    else:  # AI ne kaha koi match nahi, aur search karo
+        more = []
+        for q in queries[:3]:
+            for c in _photo_candidates(q + " close up", used):
+                if c["id"] not in seen:
+                    seen.add(c["id"]); more.append(c)
+        p2 = _ai_pick_photo(more, subject) if more else None
+        order = [p2] if isinstance(p2, dict) else []
+    for c in order[:4]:
+        try:
+            return _save_photo(c["full"], c["id"])
+        except Exception as e:
+            log(f"Photo skip: {str(e)[:80]}")
+    log("Topic se match karti photo nahi mili - bina photo wala design banega.")
     return None
 
 
@@ -1630,7 +1702,8 @@ def cmd_generate(force=False):
     log("Aaj ka content ban raha hai...")
     data = make_content()
     log(f"Topic: {data['topic']}  |  {data.get('why_today', '')}")
-    photo = get_photo(data.get("photo_query", "healthy lifestyle"))
+    photo = get_photo(data.get("photo_query", "healthy lifestyle"), data.get("photo_queries") or [],
+                      f"{data.get('poster_title', '')} ({data.get('topic', '')}). Tips: " + "; ".join(data.get("points", [])))
     poster = make_poster(data, photo, os.path.join(OUT, f"{today}.jpg"))
     caption = data["caption"].strip() + "\n\n" + data.get("hashtags", "").strip()
     with open(os.path.join(OUT, f"{today}.txt"), "w", encoding="utf-8") as f:
