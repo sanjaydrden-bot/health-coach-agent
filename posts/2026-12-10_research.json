@@ -9,19 +9,19 @@
    ]
   },
   {
+   "q": "sensex index",
+   "traffic": "10000+",
+   "news": [
+    "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As US Fed Hikes Interest Rate",
+    "Stock markets turn negative after initial gains; IT, metal stocks drag"
+   ]
+  },
+  {
    "q": "gurnoor brar ipl",
    "traffic": "200+",
    "news": [
     "PBKS, GT complete trade involving Shedge and Brar",
     "TATA IPL 2027 Trade: Suryansh Shedge Joins Gujarat Titans as Gurnoor Brar Heads to Punjab Kings"
-   ]
-  },
-  {
-   "q": "fabrizio romano",
-   "traffic": "1000+",
-   "news": [
-    "Chelsea: Fabrizio Romano confirms £30m signing is up for sale in January",
-    "Man City end link to Premier League defensive star"
    ]
   },
   {
@@ -33,19 +33,27 @@
    ]
   },
   {
-   "q": "आज का राशिफल",
-   "traffic": "500+",
-   "news": [
-    "गुरुवार को इन 3 राशियों की हो सकती है बल्ले-बल्ले, आर्थिक मामलों में राहत के साथ कामयाबी के संकेत, ये हैं क",
-    "Aaj ka Rashifal 10 दिसंबर 2026: कुंभ राशि वालों की धन की स्थिति में सुधार होगा, जानें अन्य राशियों का हाल"
-   ]
-  },
-  {
    "q": "তাপস রায়",
    "traffic": "200+",
    "news": [
     "রাজ্যের নাম পশ্চিমবঙ্গ করা নিয়ে প্রস্তাব পেশ বিধানসভায়। রাজ্যের আবহাওয়া কেমন থাকবে। নজরে কী",
     "রাজ্যের নামবদলের প্রস্তাব পাস বিধানসভায়! শুভেন্দু-সরকারের সিদ্ধান্তকে সমর্থন দিল সিপিএম, সম্মতি তৃণমূলের দুই শিবিরেরও"
+   ]
+  },
+  {
+   "q": "fabrizio romano",
+   "traffic": "200+",
+   "news": [
+    "Transfer rumors, news: Arsenal turn to Antonio Nusa as Vinicius Jr pursuit ends",
+    "Antonio Nusa: ‘The Norwegian Neymar’ is now choosing when to add chaos"
+   ]
+  },
+  {
+   "q": "आज का राशिफल",
+   "traffic": "500+",
+   "news": [
+    "गुरुवार को इन 3 राशियों की हो सकती है बल्ले-बल्ले, आर्थिक मामलों में राहत के साथ कामयाबी के संकेत, ये हैं क",
+    "Aaj ka Rashifal 10 दिसंबर 2026: कुंभ राशि वालों की धन की स्थिति में सुधार होगा, जानें अन्य राशियों का हाल"
    ]
   },
   {
@@ -71,14 +79,6 @@
     "Clayton, Rocchiccioli earn maiden Test call-ups as Lyon misses out",
     "Bailey: Rocchiccioli has been 'incredibly consistent'"
    ]
-  },
-  {
-   "q": "fed rate hike gold price",
-   "traffic": "50000+",
-   "news": [
-    "Gold Falls as Traders Assess Fed Signals for Next Year",
-    "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes"
-   ]
   }
  ],
  "health_trends": [
@@ -92,81 +92,6 @@
   }
  ],
  "news": [
-  {
-   "title": "Universal Health Coverage: What Should India's Next Union Budget Prioritise to Make Healthcare Accessible and Financially Sustainable?",
-   "source": "www.healthcareexecutive.in",
-   "feed": "India health news"
-  },
-  {
-   "title": "Telangana: Indian state races to fight spread of deadly Nipah virus",
-   "source": "BBC",
-   "feed": "India health news"
-  },
-  {
-   "title": "BlogDescription",
-   "source": "pib.gov.in",
-   "feed": "India health news"
-  },
-  {
-   "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
-   "source": "Al Jazeera",
-   "feed": "India health news"
-  },
-  {
-   "title": "Water, sanitation and hygiene improvements and public health in India",
-   "source": "INSIGHTS IAS",
-   "feed": "India health news"
-  },
-  {
-   "title": "India achieves milestone with HDI score of 0.700 first time: Health Minister",
-   "source": "News On AIR",
-   "feed": "India health news"
-  },
-  {
-   "title": "Khalid Cancels India Tour Following ‘Health Concerns’",
-   "source": "Rolling Stone India",
-   "feed": "India health news"
-  },
-  {
-   "title": "Why has the Centre asked clinics to list children with autism given stem cell therapy?",
-   "source": "India Today",
-   "feed": "India health news"
-  },
-  {
-   "title": "RSSDI Introduces Free Digital Health Course to Strengthen Diabetes Care",
-   "source": "The Indian Practitioner",
-   "feed": "India health news"
-  },
-  {
-   "title": "India Pushes For Equitable Access To Next Gen TB Vaccines",
-   "source": "BW Healthcare World",
-   "feed": "India health news"
-  },
-  {
-   "title": "Khalid Cancels Debut India Tour Due To Health Concerns, All 3 Shows Called Off; Refund Deets Here!",
-   "source": "Curly Tales",
-   "feed": "India health news"
-  },
-  {
-   "title": "Apollo becomes first Indian hospital to join Pope’s global children’s health alliance",
-   "source": "The Times of India",
-   "feed": "India health news"
-  },
-  {
-   "title": "Nipah virus death toll in southern India rises to 5",
-   "source": "Anadolu Ajansı",
-   "feed": "India health news"
-  },
-  {
-   "title": "India has saved 2.5 million lives through better sanitation, but remains the country with the most WASH-related deaths: WHO report",
-   "source": "Down To Earth",
-   "feed": "India health news"
-  },
-  {
-   "title": "With 1 In 3 Deaths In 2023, India Records Highest Fatalities From Unsafe Water And Sanitation Globally: WHO",
-   "source": "Health and Me",
-   "feed": "India health news"
-  },
   {
    "title": "Health Ministry workshop focuses on early detection, contact tracing to curb leprosy transmission",
    "source": "DD News",
@@ -193,6 +118,16 @@
    "feed": "MP / Indore"
   },
   {
+   "title": "Chhindwara cough syrup deaths: Congress questions reinstatement of drug inspectors",
+   "source": "The New Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh: Five killed as truck collides with auto-rickshaw; driver flees",
+   "source": "ANI News",
+   "feed": "MP / Indore"
+  },
+  {
    "title": "A 70-year-old woman from Madhya Pradesh had been missing for nine months when a Mumbai ambulance driver c",
    "source": "The Times of India",
    "feed": "MP / Indore"
@@ -203,23 +138,13 @@
    "feed": "MP / Indore"
   },
   {
-   "title": "Japanese Encephalitis cases reported in Madhya Pradesh’s Gwalior-Chambal region, two children hospitalised",
-   "source": "The Statesman",
-   "feed": "MP / Indore"
-  },
-  {
-   "title": "Madhya Pradesh: Dalit Youth Alleges Assault, Robbery and Urination by Villagers",
-   "source": "The Observer Post",
+   "title": "Four Killed, Three Injured As Their Car Rams Parked Truck In Madhya Pradesh's Satna",
+   "source": "ETV Bharat",
    "feed": "MP / Indore"
   },
   {
    "title": "Stray dogs maul 73-year-old woman in Indore bite off her nose",
    "source": "The Week",
-   "feed": "MP / Indore"
-  },
-  {
-   "title": "Four Killed, Three Injured As Their Car Rams Parked Truck In Madhya Pradesh's Satna",
-   "source": "ETV Bharat",
    "feed": "MP / Indore"
   },
   {
@@ -238,8 +163,8 @@
    "feed": "MP / Indore"
   },
   {
-   "title": "ESIC Medical College & Hospital Indore Recruitment 2026",
-   "source": "FreeJobAlert.Com",
+   "title": "Indore Dengue Cases Cross 200: Bholaram Ustad Marg Emerges As Biggest Hotspot With Nearly 30% Cases",
+   "source": "Free Press Journal",
    "feed": "MP / Indore"
   },
   {
@@ -258,108 +183,185 @@
    "feed": "Hindi health"
   },
   {
+   "title": "दियोटसिद्ध: हरसौर में स्वास्थ्य जांच शिविर में 150 लोगों की जांची सेहत",
+   "source": "Amar Ujala",
+   "feed": "Hindi health"
+  },
+  {
    "title": "भनेड़ा में गर्भवती महिलाओं को स्वास्थ्य के प्रति जागरूक किया: रामा एफएम 90.0 की टीम ने स्मार्ट एनजीओ के निर...",
    "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "सूरजपुर में चेचक से संक्रमित मिले बच्चे, पीड़ित सरकारी स्कूल के छात्र, कलेक्टर ने दिए स्वास्थ्य विभाग को निर्देश",
+   "source": "ETV Bharat",
    "feed": "Hindi health"
   },
   {
    "title": "एंबुलेंस न मिलने से 78 वर्षीय गोपुली देवी की मौत, स्वास्थ्य व्यवस्था पर उठे सवाल",
    "source": "Jagran",
    "feed": "Hindi health"
+  },
+  {
+   "title": "अपोलो हॉस्पिटल्स पोप के वैश्विक बाल स्वास्थ्य गठबंधन से जुड़ा",
+   "source": "Awaz The Voice",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "महाराष्ट्र: 107 महिला गन्ना मजदूरों के गर्भाशय निकाले गए; दोषी डॉक्टरों पर कार्रवाई की स्वास्थ्य मंत्री की चेतावनी",
+   "source": "ChiniMandi",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "विश्व स्वास्थ्य संगठन (डब्ल्यूएचओ) ने मलेरिया नियंत्रण में हासिल की गई प्रगति के उलट होने के जोखिम की चेतावनी दी है।",
+   "source": "Vietnam.vn",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "बठिंडा में आउटसोर्स स्वास्थ्य कर्मचारी दूसरे दिन भी हड़ताल पर: नौकरी पक्की और समान वेतन की मांग, स्वास्थ्य ...",
+   "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "अपने स्वास्थ्य संबंधी ज्ञान का परीक्षण करें और मैन्युलाइफ से शानदार पुरस्कार जीतने का मौका पाएं!",
+   "source": "Vietnam.vn",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "चरगावां स्वास्थ्य केंद्र में 11 दिसंबर को नसबंदी शिविर: महिला-पुरुष करा सकेंगे पंजीकरण, विशेषज्ञ सर्जन की द...",
+   "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "ताम बिन्ह बाल संरक्षण केंद्र में 300 से अधिक बच्चों की स्वास्थ्य जांच की गई।",
+   "source": "Vietnam.vn",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "गोविंदपुरी में 208 लोगों की मुफ्त स्वास्थ्य जांच हुई: भाजपा नेता के नेतृत्व में शिविर लगा, जरूरतमंदों को मु...",
+   "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "Intestinal bacteria that mark DNA could help detect colorectal cancer risk",
+   "source": "Euronews.com",
+   "feed": "Health section"
+  },
+  {
+   "title": "Parkinson’s disease: A change in brain implant settings helps patients walk better",
+   "source": "The Indian Express",
+   "feed": "Health section"
+  },
+  {
+   "title": "Adenovirus Found In Bengaluru Sewage All Year: What The ICMR-NIV Study Reveals",
+   "source": "NDTV",
+   "feed": "Health section"
+  },
+  {
+   "title": "Abbott Launches Next Generation Hepatitis C Test",
+   "source": "BW Healthcare World",
+   "feed": "Health section"
+  },
+  {
+   "title": "Top-Down and At-Home IL-23 Therapy in Crohn's, With Jordan Axelrad, MD, MPH",
+   "source": "HCPLive",
+   "feed": "Health section"
   }
  ],
- "errors": [],
+ "errors": [
+  "India health news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=health+India+when:2d&hl=en-IN&gl=IN&ceid=IN:en"
+ ],
  "youtube": {
   "videos": [
    {
     "title": "ठंड में दुपट्टा ओढ़ने के 5 दमदार हैक 😱 जिसे देखकर सभी के होश उड़ जाएंगे! 🔥#shorts",
-    "views": 2928233,
-    "likes": 46035,
+    "views": 2932829,
+    "likes": 46073,
     "channel": "Health Tips Friends"
    },
    {
     "title": "my hair care routine that I’ve been loving🤍 #shorts #ashortaday #haircare",
-    "views": 1819594,
-    "likes": 58820,
+    "views": 1820703,
+    "likes": 58843,
     "channel": "Mridul Sharma"
    },
    {
     "title": "చివర్లో నా కవరింగ్…నాన్న ఎక్స్‌ప్రెషన్ మిస్ అవ్వకండి! 😂 #sensora #food #healthtips",
-    "views": 1802464,
-    "likes": 17836,
+    "views": 1805680,
+    "likes": 17846,
     "channel": "sensora toothpaste"
    },
    {
     "title": "చేతులు, కాళ్లలో తిమ్మిర్లు వస్తున్నాయా? #VitaminB12 #B12Deficiency #HealthTips #TeluguHealth #Shorts",
-    "views": 1025342,
+    "views": 1025408,
     "likes": 3405,
     "channel": "Chandana Trends Telugu"
    },
    {
     "title": "पानी कम पीने के 6 खौफनाक नुकसान! 😱 आखिरी नुकसान जानकर चौंक जाएंगे | Health Tips",
-    "views": 956551,
-    "likes": 25781,
+    "views": 956955,
+    "likes": 25795,
     "channel": "WAQIA E ISLAM786"
    },
    {
     "title": "Health Tips || Day 8 #habitsthatchangeyourlife #healthyfood #food",
-    "views": 918264,
-    "likes": 3070,
+    "views": 918882,
+    "likes": 3087,
     "channel": "ManaHealthChannel"
    },
    {
     "title": "Health Tips || Day 11 #habitsthatchangeyourlife #healthyfood #food",
-    "views": 731951,
-    "likes": 1933,
+    "views": 733213,
+    "likes": 1936,
     "channel": "ManaHealthChannel"
    },
    {
+    "title": "health tips|| important gk || general knowledge || Odia Gk || short gk || most important Gk",
+    "views": 681164,
+    "likes": 1284,
+    "channel": "Pravash Education "
+   },
+   {
     "title": "Magical Teeth Cleaning Tips | Get Rid Of Yellow Teeth Naturally, Healthy Smile At Home #teethcare",
-    "views": 653596,
-    "likes": 5091,
+    "views": 653784,
+    "likes": 5096,
     "channel": "Health Beauty Treat"
    },
    {
-    "title": "सारे दिन की थकान दूर होगी #shorts #healthylifestyle #milk #trending #facts #trending",
-    "views": 622372,
-    "likes": 6897,
-    "channel": "Anjali ki rasoi"
-   },
-   {
     "title": "#foodie # #thenidoctor #health #healthtips #periyakulam #btshomoeoclinic #theni",
-    "views": 620872,
-    "likes": 3747,
+    "views": 622859,
+    "likes": 3752,
     "channel": "thenidoctor "
    },
    {
+    "title": "सारे दिन की थकान दूर होगी #shorts #healthylifestyle #milk #trending #facts #trending",
+    "views": 622690,
+    "likes": 6898,
+    "channel": "Anjali ki rasoi"
+   },
+   {
     "title": "🍵सर्दी-जुकाम का देसी काढ़ा |🌿#सर्दीजुकाम#देसीकाढ़ा #घरेलूनुस्खे #WinterHealth #HealthTips#cold#viral",
-    "views": 608755,
-    "likes": 4614,
+    "views": 609003,
+    "likes": 4617,
     "channel": "sehat ka raj by Nisha"
    },
    {
     "title": "Top 5 Health Medicine & Their Benefits | Health Tips #Shorts #Viral",
-    "views": 517737,
+    "views": 517921,
     "likes": 1277,
     "channel": "A3 MEDICAL HUB "
    },
    {
     "title": "Simple Ayurvedic home remedies, natural healing tips, and root-cause solutions for everyday health.",
-    "views": 512560,
-    "likes": 7365,
+    "views": 512682,
+    "likes": 7371,
     "channel": "Jivika "
    },
    {
     "title": "രാത്രി നല്ല സുഖമായി ഉറക്കം കിട്ടാൻ തൊടിയിലെ 5 നാടൻ വഴികൾ 🌿 | Sleep Well Tips #shorts #healthtips",
-    "views": 471965,
-    "likes": 9661,
+    "views": 472035,
+    "likes": 9663,
     "channel": "കൃഷി അറിവുകൾ മലയാളം"
-   },
-   {
-    "title": "Happy LIfe Tips #health #podcast #couples #counseling #advice",
-    "views": 428467,
-    "likes": 7771,
-    "channel": "goldenpodcast"
    }
   ],
   "hashtags": [
