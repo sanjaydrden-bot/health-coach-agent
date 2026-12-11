@@ -1,0 +1,381 @@
+{
+ "trends": [
+  {
+   "q": "nba",
+   "traffic": "1000+",
+   "news": [
+    "2026 NBA Cup: Schedule, scores, semifinal takeaways and updates",
+    "Which team will win the NBA Cup 2026? Prediction for the Spurs vs Celtics final game"
+   ]
+  },
+  {
+   "q": "बिबट्या",
+   "traffic": "100+",
+   "news": []
+  },
+  {
+   "q": "weather srinagar",
+   "traffic": "200+",
+   "news": [
+    "Ramban admn warns people against going near water bodies | Hindustan Times",
+    "Heavy snowfall and freezing temperatures create icy landscapes in Kashmir valley - India Today"
+   ]
+  },
+  {
+   "q": "bribery",
+   "traffic": "100+",
+   "news": [
+    "Odisha tehsildar in Vigilance net for bribery",
+    "Odisha Vigilance Nabs Tumudibandh Tahasildar While Accepting Rs 10,000 Bribe for Land Conversion"
+   ]
+  },
+  {
+   "q": "షేర్ ధర",
+   "traffic": "100+",
+   "news": [
+    "ఒక్క రోజే ఏకంగా 20 శాతం జంప్. అప్పర్ సర్క్యూట్ లో లాక్ అయిన HPL ఎలక్ట్రిక్ అండ్ పవర్ షేర్.",
+    "US Fed: వడ్డీ రేట్లు పెంచిన యూఎస్‌ ఫెడరల్‌ రిజర్వ్‌"
+   ]
+  },
+  {
+   "q": "mavericks vs trail blazers",
+   "traffic": "100+",
+   "news": [
+    "Trail Blazers vs. Mavericks (Dec 10, 2026) Live Score",
+    "Trail Blazers vs. Mavericks (11 Dec, 2026) Pregame"
+   ]
+  },
+  {
+   "q": "स्पाइस जेट",
+   "traffic": "100+",
+   "news": [
+    "SpiceJet Trading Suspend: स्पाइसजेट शेयरों में ट्रेडिंग पर रोक, BSE ने अचानक लिया बड़ा फैसला, जानें वजह",
+    "कंपनी ने आज तक स्थगित की थीं उड़ानें: स्पाइस जेट का बुकिंग पोर्टल बंद, बिहार के 10 हजार यात्रियों के 15 करो..."
+   ]
+  },
+  {
+   "q": "warriors vs nuggets",
+   "traffic": "200+",
+   "news": [
+    "Preview: Curry is back, but the Warriors still have work to do",
+    "NBA Moneyline Picks: +230 Parlay for Thursday, December 10"
+   ]
+  },
+  {
+   "q": "lakers vs jazz",
+   "traffic": "200+",
+   "news": [
+    "Jazz vs. Lakers (11 Dec, 2026) Pregame",
+    "Jazz vs. Lakers Prediction, Spread, NBA Picks – Thursday, December 10"
+   ]
+  },
+  {
+   "q": "earthquake today",
+   "traffic": "200+",
+   "news": [
+    "Six big earthquakes hit Los Angeles before the Manhattan Beach quake",
+    "Earthquakes keep rattling Southern California. Is the 'Big One' near?"
+   ]
+  }
+ ],
+ "health_trends": [
+  {
+   "q": "weather srinagar",
+   "traffic": "200+",
+   "news": [
+    "Ramban admn warns people against going near water bodies | Hindustan Times",
+    "Heavy snowfall and freezing temperatures create icy landscapes in Kashmir valley - India Today"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "India expands medical, nursing and allied health workforce to boost equitable access to specialised care",
+   "source": "DD News",
+   "feed": "India health news"
+  },
+  {
+   "title": "Telangana: Indian state races to fight spread of deadly Nipah virus",
+   "source": "BBC",
+   "feed": "India health news"
+  },
+  {
+   "title": "Universal Health Coverage: What Should India's Next Union Budget Prioritise to Make Healthcare Accessible and Financially Sustainable?",
+   "source": "Healthcare Executive",
+   "feed": "India health news"
+  },
+  {
+   "title": "In rural India, efforts to expand access to care",
+   "source": "Healthcare IT News",
+   "feed": "India health news"
+  },
+  {
+   "title": "A hybrid model for rural India’s healthcare",
+   "source": "MobiHealthNews",
+   "feed": "India health news"
+  },
+  {
+   "title": "AI brings high-quality care to rural India",
+   "source": "Healthcare Finance News",
+   "feed": "India health news"
+  },
+  {
+   "title": "IIM Bangalore's new centre to study healthcare economics; focus on affordability, access and quality",
+   "source": "ET Education",
+   "feed": "India health news"
+  },
+  {
+   "title": "BlogDescription",
+   "source": "pib.gov.in",
+   "feed": "India health news"
+  },
+  {
+   "title": "Nipah virus outbreak in India kills five, nearly 700 quarantined",
+   "source": "Al Jazeera",
+   "feed": "India health news"
+  },
+  {
+   "title": "Rajasthan’s Right to Health Act Explained: Emergency Care, Free Treatment and 20 Patient Rights",
+   "source": "The Better India",
+   "feed": "India health news"
+  },
+  {
+   "title": "16th BRICS Health Ministers’ meeting concludes successfully under India’s chairship",
+   "source": "DD News",
+   "feed": "India health news"
+  },
+  {
+   "title": "Affordable and Accessible Healthcare for All",
+   "source": "www.pib.gov.in",
+   "feed": "India health news"
+  },
+  {
+   "title": "AI, preventive care and indigenous medtech top healthcare agenda for 2027",
+   "source": "ET HealthWorld",
+   "feed": "India health news"
+  },
+  {
+   "title": "India deepens use of artificial intelligence to overhaul healthcare delivery",
+   "source": "DD News",
+   "feed": "India health news"
+  },
+  {
+   "title": "NFHS-6 Fact Sheets highlight health gains, support government’s data harmonisation drive",
+   "source": "DD News",
+   "feed": "India health news"
+  },
+  {
+   "title": "Agriculture Minister Shivraj Singh Chouhan launches initiative to develop one lakh Soil Health Entrepreneurs at Vidisha in Madhya Pradesh",
+   "source": "News On AIR",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Health Ministry workshop focuses on early detection, contact tracing to curb leprosy transmission",
+   "source": "DD News",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Japanese Encephalitis Cases In Madhya Pradesh Spark Concern: Experts Explain Why Children Are At Risk",
+   "source": "Health and Me",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Two Japanese Encephalitis Cases Reported In Madhya Pradesh: What To Know About The Mosquito-Borne Infection",
+   "source": "NDTV",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "45-Year-Old Man Dies After Ambulance Allegedly Runs Out Of Oxygen In Madhya Pradesh's Mandla",
+   "source": "ETV Bharat",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Chhindwara cough syrup deaths: Congress questions reinstatement of drug inspectors",
+   "source": "The New Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "A 70-year-old woman from Madhya Pradesh had been missing for nine months when a Mumbai ambulance driver c",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "MP: Gwalior-Chambal reports Japanese Encephalitis outbreak; two children hospitalised",
+   "source": "ANI News",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Japanese Encephalitis cases reported in Madhya Pradesh’s Gwalior-Chambal region, two children hospitalised",
+   "source": "The Statesman",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "30 injured in fire and cylinder blast at MP’s Barwani grocery warehouse",
+   "source": "Telangana Today",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "8,100 plus child deaths in 4 yrs in Madhya Pradesh’s tribal blocks",
+   "source": "Madhyamam",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh: Dalit Youth Alleges Assault, Robbery and Urination by Villagers",
+   "source": "The Observer Post",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh: Five killed as truck collides with auto-rickshaw; driver flees",
+   "source": "ANI News",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "MP’s winter health scare: Dengue positivity tops 10%, malaria deaths reported after four years",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Four Killed, Three Injured As Their Car Rams Parked Truck In Madhya Pradesh's Satna",
+   "source": "ETV Bharat",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "भुवनेश्वर में 11वीं विश्व आयुर्वेद कांग्रेस और राष्ट्रीय आरोग्य एक्सपो का उद्घाटन",
+   "source": "www.pib.gov.in",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "उज्जैन में आठवीं पास चला रहा था यौन रोग उपचार क्लिनिक, स्वास्थ्य विभाग ने छापा मारकर किया सील",
+   "source": "Navbharat Live",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "अभियान: चंदनबिरही में लगाया स्वास्थ्य शिविर",
+   "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "दिल्ली सरकार नशा छोड़ने वालों को देगी स्वास्थ्य और रोजगार की सुविधा, शुरू करेगी जन-जागरूकता अभियान",
+   "source": "Jagran",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "राष्ट्रीय मानवाधिकार आयोग ने पंजाब में गर्भवती महिला के स्वास्थ्य केंद्र के बाहर प्रसव मामले का लिया स्वतः संज्ञान | आकाशवाणी न्यूज़",
+   "source": "News On AIR",
+   "feed": "Hindi health"
+  }
+ ],
+ "errors": [],
+ "youtube": {
+  "videos": [
+   {
+    "title": "చివర్లో నా కవరింగ్…నాన్న ఎక్స్‌ప్రెషన్ మిస్ అవ్వకండి! 😂 #sensora #food #healthtips",
+    "views": 1926402,
+    "likes": 18685,
+    "channel": "sensora toothpaste"
+   },
+   {
+    "title": "#usa #naturalremedies #holistichealth",
+    "views": 1341912,
+    "likes": 45103,
+    "channel": "NoéTips"
+   },
+   {
+    "title": "Health Tips || Day 8 #habitsthatchangeyourlife #healthyfood #food",
+    "views": 1047591,
+    "likes": 3573,
+    "channel": "ManaHealthChannel"
+   },
+   {
+    "title": "पानी कम पीने के 6 खौफनाक नुकसान! 😱 आखिरी नुकसान जानकर चौंक जाएंगे | Health Tips",
+    "views": 1020837,
+    "likes": 27308,
+    "channel": "WAQIA E ISLAM786"
+   },
+   {
+    "title": "జుట్టుకి రంగు వేస్తే క్యాన్సర్ వస్తుందా?? #sensora #telugu #teluguhealthtips #healthtips",
+    "views": 920039,
+    "likes": 8500,
+    "channel": "sensora toothpaste"
+   },
+   {
+    "title": "Uñas perfectas en casa: el truco que nadie te cuenta #tips #cuidadopersonal #belleza",
+    "views": 849738,
+    "likes": 14529,
+    "channel": "Remedios de Salud"
+   },
+   {
+    "title": "🥛 4 Everyday Foods & Their Surprising Benefits! 😱💪 #Shorts #healthtips #whatsapp status",
+    "views": 783298,
+    "likes": 6309,
+    "channel": "Desi Health Power"
+   },
+   {
+    "title": "#foodie # #thenidoctor #health #healthtips #periyakulam #btshomoeoclinic #theni",
+    "views": 725195,
+    "likes": 4105,
+    "channel": "thenidoctor "
+   },
+   {
+    "title": "Magical Teeth Cleaning Tips | Get Rid Of Yellow Teeth Naturally, Healthy Smile At Home #teethcare",
+    "views": 678144,
+    "likes": 5385,
+    "channel": "Health Beauty Treat"
+   },
+   {
+    "title": "Tulsi ji winter care tips #ytshorts #tulsi #winter #care #tips",
+    "views": 554467,
+    "likes": 2614,
+    "channel": "alpha vatika"
+   },
+   {
+    "title": "Simple Ayurvedic home remedies, natural healing tips, and root-cause solutions for everyday health.",
+    "views": 532702,
+    "likes": 7980,
+    "channel": "Jivika "
+   },
+   {
+    "title": "Top 5 Health Medicine & Their Benefits | Health Tips #Shorts #Viral",
+    "views": 531176,
+    "likes": 1304,
+    "channel": "A3 MEDICAL HUB "
+   },
+   {
+    "title": "Happy LIfe Tips #health #podcast #couples #counseling #advice",
+    "views": 494305,
+    "likes": 8644,
+    "channel": "goldenpodcast"
+   },
+   {
+    "title": "కళ్లు తిరుగుతుంటే, నీరసంగా అనిపిస్తే ఇవి తినండి! | Telugu Health Tips #Shorts #viral",
+    "views": 403171,
+    "likes": 1498,
+    "channel": "GNstudio "
+   },
+   {
+    "title": "वजन कम करने के लिए जीरा और सौंफ का पानी लें #shorts #weightlosstips #viraltrending",
+    "views": 374761,
+    "likes": 4206,
+    "channel": "Pooja's Home Kitchen"
+   }
+  ],
+  "hashtags": [
+   "healthtips",
+   "healthylifestyle",
+   "food",
+   "sensora",
+   "tips",
+   "health",
+   "naturalremedies",
+   "healthyfood",
+   "teethcare",
+   "usa",
+   "holistichealth",
+   "teluguhealthtips",
+   "desinuskhe",
+   "weightlosstips",
+   "homeremedies"
+  ]
+ },
+ "instagram": null
+}
