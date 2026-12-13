@@ -1,0 +1,400 @@
+{
+ "trends": [
+  {
+   "q": "तुकाराम मुंढे",
+   "traffic": "100+",
+   "news": [
+    "रेस्टोरेंट पर एक्शन के बाद गौरी खान पहुंचीं हाईकोर्ट, तुकाराम मुंढे बोले- नाम-पता देखकर कार्रवाई नहीं करते",
+    "FDA के खिलाफ बॉम्बे हाईकोर्ट पहुंचीं शाहरुख खान की पत्नी गौरी खान, दायर की याचिका, TORII से जुड़ा है मामला"
+   ]
+  },
+  {
+   "q": "sergei pavlovich",
+   "traffic": "100+",
+   "news": [
+    "Alex Pereira | Bigger, Faster, Stronger",
+    "UFC 335: Alex Pereira expects heavyweight title shot if he beats Sergei Pavlovich"
+   ]
+  },
+  {
+   "q": "suns vs timberwolves",
+   "traffic": "200+",
+   "news": [
+    "Game Preview: Suns host Timberwolves in challenging defensive matchup",
+    "Game Preview #26: Wolves at Suns Game Thread"
+   ]
+  },
+  {
+   "q": "শনি",
+   "traffic": "1000+",
+   "news": [
+    "Shani Horoscope : আজ থেকেই শনির মার্গী দশা, জীবনে জমবে সমস্যার পাহাড়, ৫ রাশি সাবধান",
+    "শনি মার্গী হলে কি সাড়েসাতির অবসান হবে? কবলে থাকা তিন রাশির কে কেমন ফল পাবে? রইল সমস্ত প্রশ্নের উত্তর"
+   ]
+  },
+  {
+   "q": "stock",
+   "traffic": "200+",
+   "news": [
+    "The stock market is losing its most important asset. Investors should be worried.",
+    "S&P 500: A Warning From The Nasdaq, And Why A Fed Flush Could Be A Buy (Technical Analysis)"
+   ]
+  },
+  {
+   "q": "lisa",
+   "traffic": "100+",
+   "news": [
+    "Federal Reserve’s Cook says White House hearing is an ‘ambush’ that she won’t attend",
+    "Lisa Cook's lawyers say White House is laying groundwork to prosecute her"
+   ]
+  },
+  {
+   "q": "josh inglis",
+   "traffic": "10000+",
+   "news": [
+    "Blundell gives his sons a memory and NZ a shot at history",
+    "Australia vs New Zealand: Home side face battle to save first Test in Perth after Tom Blundell century"
+   ]
+  },
+  {
+   "q": "king green",
+   "traffic": "500+",
+   "news": [
+    "Green vs. Gordon: UFC 335 Preview, Fight Props & Odds",
+    "UFC 335 adds two fights to card headlined by Oliveira vs. Lopes"
+   ]
+  },
+  {
+   "q": "ರಾಶಿ",
+   "traffic": "1000+",
+   "news": [
+    "ಡಿಸೆಂಬರ್ 13ರ ಭಾನುವಾರದ ರಾಶಿ ಭವಿಷ್ಯ: ಈ ರಾಶಿಗಳಿಗೆ ಅದೃಷ್ಟದ ಬಾಗಿಲು ಓಪನ್, ಹಣದ ಲಾಭದ ಯೋಗ",
+    "ದಿನ ಭವಿಷ್ಯ : ಇಂದು ಕೊನೆಯ ಕಾರ್ತಿಕ ಸೋಮವಾರ, ಈ ರಾಶಿಗೆ ಮಹಾದೇವನ ಅನುಗ್ರಹದಿಂದ ನೆಮ್ಮದಿ, ಸಮೃದ್ಧಿ"
+   ]
+  },
+  {
+   "q": "ಶ್ರೇಯಸ್ ಐಯ್ಯರ್",
+   "traffic": "2000+",
+   "news": [
+    "IND vs SL:ಮೊದಲ ಪಂದ್ಯಕ್ಕೆ ಟೀಂ ಇಂಡಿಯಾ ಪ್ಲೇಯಿಂಗ್ 11 ಬಹಿರಂಗ; ಮಾತನಾಡುವ ಭರದಲ್ಲಿ ಎಲ್ಲವನ್ನೂ ಬಾಯ್ಬಿಟ್ಟ ಗಿಲ್!",
+    "ಭಾರತ-ಶ್ರೀಲಂಕಾ ಸರಣಿ: ವೇಳಾಪಟ್ಟಿ, ತಂಡಗಳು, ಸಮಯ, ಲೈವ್ ಸ್ಟ್ರೀಮಿಂಗ್ ಸಂಪೂರ್ಣ ಮಾಹಿತಿ"
+   ]
+  }
+ ],
+ "health_trends": [
+  {
+   "q": "sergei pavlovich",
+   "traffic": "100+",
+   "news": [
+    "Alex Pereira | Bigger, Faster, Stronger",
+    "UFC 335: Alex Pereira expects heavyweight title shot if he beats Sergei Pavlovich"
+   ]
+  },
+  {
+   "q": "stock",
+   "traffic": "200+",
+   "news": [
+    "The stock market is losing its most important asset. Investors should be worried.",
+    "S&P 500: A Warning From The Nasdaq, And Why A Fed Flush Could Be A Buy (Technical Analysis)"
+   ]
+  },
+  {
+   "q": "king green",
+   "traffic": "500+",
+   "news": [
+    "Green vs. Gordon: UFC 335 Preview, Fight Props & Odds",
+    "UFC 335 adds two fights to card headlined by Oliveira vs. Lopes"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "Union Ministry of Health and Family Welfare celebrates India’s landmark achievement of lifting nearly 50 crore people out of poverty, highlight’s role of accessible and affordable healthcare",
+   "source": "Press Information Bureau",
+   "feed": "India health news"
+  },
+  {
+   "title": "The 15 Most Googled Health Questions In India In 2026: Are You Asking These Too?",
+   "source": "NDTV",
+   "feed": "India health news"
+  },
+  {
+   "title": "India's rising public healthcare investment cuts out-of-pocket health spending by nearly 22 pc",
+   "source": "MorungExpress",
+   "feed": "India health news"
+  },
+  {
+   "title": "Building India’s next health care infrastructure layer | Hindustan Times",
+   "source": "Hindustan Times",
+   "feed": "India health news"
+  },
+  {
+   "title": "Health Systems anchors Philips India’s FY26 growth as revenue rises 9.7%",
+   "source": "Medical Buyer",
+   "feed": "India health news"
+  },
+  {
+   "title": "India Healthcare Spending Rises as Household Costs Fall",
+   "source": "https://www.newsage.in/",
+   "feed": "India health news"
+  },
+  {
+   "title": "Japan–ILO cooperation strengthens maternity protection and occupational safety and health in India",
+   "source": "International Labour Organization",
+   "feed": "India health news"
+  },
+  {
+   "title": "Eco India, Episode 341: How can our good food choices define the health of our planet?",
+   "source": "Scroll.in",
+   "feed": "India health news"
+  },
+  {
+   "title": "JP Nadda highlights role of accessible, affordable healthcare as India lifts 50 crore out of poverty",
+   "source": "tennews.in",
+   "feed": "India health news"
+  },
+  {
+   "title": "Health Ministry Highlights Role of Affordable Healthcare in Lifting Nearly 50 Crore People Out of Poverty",
+   "source": "DD India",
+   "feed": "India health news"
+  },
+  {
+   "title": "India’s Pharma Sector Must Go Beyond Generics, Pursue Greater R&D and Innovation: Piyush Goyal",
+   "source": "DD News",
+   "feed": "India health news"
+  },
+  {
+   "title": "New AIIMS Emerging as Beacons of Research and Innovation, Strengthening India’s Healthcare Research Ecosystem",
+   "source": "Press Information Bureau",
+   "feed": "India health news"
+  },
+  {
+   "title": "TCS Unveils Agentic AI Tool for US Health Insurers",
+   "source": "Analytics India Magazine",
+   "feed": "India health news"
+  },
+  {
+   "title": "Aquarius Horoscope Today, December 13, 2026: Avoid Arguments, Health Will Remain Normal",
+   "source": "India Today",
+   "feed": "India health news"
+  },
+  {
+   "title": "Health Insurance Is No Longer Optional Says Star Health CEO Anand Roy",
+   "source": "The Core",
+   "feed": "India health news"
+  },
+  {
+   "title": "In Madhya Pradesh, 32 of 37 Balaghat children died before they could reach a hospital",
+   "source": "The Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Two Japanese Encephalitis Cases Reported In Madhya Pradesh: What To Know About The Mosquito-Borne Infection",
+   "source": "NDTV",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Worker dies after speeding airport vehicle rams work-trolley on Indore runway",
+   "source": "The New Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "A 70-year-old woman from Madhya Pradesh had been missing for nine months when a Mumbai ambulance driver c",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh: 5 killed, 3 injured as vehicle tyre bursts in Dewas",
+   "source": "ANI News",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Chhindwara cough syrup deaths: Congress questions reinstatement of drug inspectors",
+   "source": "The New Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "MP: Gwalior-Chambal reports Japanese Encephalitis outbreak; two children hospitalised",
+   "source": "ANI News",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "MP’s winter health scare: Dengue positivity tops 10%, malaria deaths reported after four years",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Why Congress MLAs wore graduation gowns to the Madhya Pradesh Assembly during the Winter Session",
+   "source": "EdexLive",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh: Five killed as truck collides with auto-rickshaw; driver flees",
+   "source": "ANI News",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "\"Guilty will not be spared\": CM Mohan Yadav suspends entire police post's staff over Indore incident",
+   "source": "ANI News",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "6 killed, 2 injured after SUV crashes into bridge after tyre burst in Madhya Pradesh",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Two friends killed, third critically injured after speeding car crashes into tree",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Indore Dengue Cases Cross 200: Bholaram Ustad Marg Emerges As Biggest Hotspot With Nearly 30% Cases",
+   "source": "Free Press Journal",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "ESIC Medical College & Hospital Indore Recruitment 2026",
+   "source": "FreeJobAlert.Com",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "केन्द्रीय स्वास्थ्य एवं परिवार कल्याण मंत्रालय ने लगभग 50 करोड़ लोगों को गरीबी से बाहर निकालने की भारत की एक ऐतिहासिक उपलब्धि का उत्सव मनाया और इसमें सुलभ एवं किफायती स्वास्थ्य सेवाओ",
+   "source": "Press Information Bureau",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "आयुष्मान भारत से 60 करोड़ से अधिक लोगों को स्वास्थ्य सुरक्षा : जेपी नड्डा",
+   "source": "DD News",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "स्वास्थ्य देखभाल लागत के बोझ को कम करना।",
+   "source": "Vietnam.vn",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "सार्वजनिक स्वास्थ्य कवरेज दिवस : स्वास्थ्य अधिकारों और विधिक जागरूकता पर चर्चा",
+   "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "स्वास्थ्य सेवाओं पर ख़र्च में, धनी व निर्धन देशों के बीच 300 गुना का अन्तर",
+   "source": "UN News",
+   "feed": "Hindi health"
+  }
+ ],
+ "errors": [],
+ "youtube": {
+  "videos": [
+   {
+    "title": "Hair Dye Cancer Telugu | జుట్టుకి రంగు వేస్తే క్యాన్సర్ వస్తుందా? #sensora #teluguhealthtips",
+    "views": 1992714,
+    "likes": 16939,
+    "channel": "sensora toothpaste"
+   },
+   {
+    "title": "Health Tips || Day 8 #habitsthatchangeyourlife #healthyfood #food",
+    "views": 1163397,
+    "likes": 4073,
+    "channel": "ManaHealthChannel"
+   },
+   {
+    "title": "सर्दियों में जैकेट और साड़ी पहनने के 5 खतरनाक स्टाइल😱जिसे देखकर पड़ोसियों के होश उड़ जाएंगे🔥#shorts",
+    "views": 1096109,
+    "likes": 13255,
+    "channel": "Health Tips Friends"
+   },
+   {
+    "title": "🥛 4 Everyday Foods & Their Surprising Benefits! 😱💪 #Shorts #healthtips #whatsapp status",
+    "views": 1018723,
+    "likes": 8215,
+    "channel": "Desi Health Power"
+   },
+   {
+    "title": "Flu Hospitalization Day 3: Fever Care Tips for Moms",
+    "views": 1015827,
+    "likes": 9091,
+    "channel": "Fat Mommy"
+   },
+   {
+    "title": "Uñas perfectas en casa: el truco que nadie te cuenta #tips #cuidadopersonal #belleza",
+    "views": 973092,
+    "likes": 16296,
+    "channel": "Remedios de Salud"
+   },
+   {
+    "title": "Secret remedy for Cold &Cough By Acharya Manish ji #shorts #cold#cough #remedy #health",
+    "views": 894520,
+    "likes": 7328,
+    "channel": "RC masala kitchen"
+   },
+   {
+    "title": "#foodie # #thenidoctor #health #healthtips #periyakulam #btshomoeoclinic #theni",
+    "views": 858814,
+    "likes": 4767,
+    "channel": "thenidoctor "
+   },
+   {
+    "title": "Health Tips || Day 12 #habitsthatchangeyourlife #healthyfood #food",
+    "views": 777466,
+    "likes": 1649,
+    "channel": "ManaHealthChannel"
+   },
+   {
+    "title": "తలనొప్పి, గ్యాస్, నిద్రలేమికి సింపుల్ ఫుడ్ టిప్స్ | Health Tips Telugu #Shorts #tips #dailyhealth",
+    "views": 664373,
+    "likes": 10450,
+    "channel": "GNstudio "
+   },
+   {
+    "title": "Eat this if you want to get rid of these 🤔 #HealthTips  #HealthyEating #Diet #Food #shorts",
+    "views": 660514,
+    "likes": 12344,
+    "channel": "Quiz nova "
+   },
+   {
+    "title": "Happy LIfe Tips #health #podcast #couples #counseling #advice",
+    "views": 639146,
+    "likes": 10575,
+    "channel": "goldenpodcast"
+   },
+   {
+    "title": "क्या आप सेहत का ये राज जानते हैं 🤔✨#shorts #ytshorts #healthtips #health #ayurveda #viral #trending",
+    "views": 412974,
+    "likes": 4112,
+    "channel": "Deepa's Cook Diary﻿"
+   },
+   {
+    "title": "मोटापा घटाओं #shorts #motapakamkare #bellyfat #bellyfatloss",
+    "views": 409324,
+    "likes": 8504,
+    "channel": "Yusuf Pharmacist life Vlog"
+   },
+   {
+    "title": "therinthukolvom #health #tips #youtubeshorts #tamil #shorts #trending",
+    "views": 361885,
+    "likes": 2013,
+    "channel": "Bright Fashions Vlogs"
+   }
+  ],
+  "hashtags": [
+   "healthtips",
+   "health",
+   "food",
+   "healthyfood",
+   "ayurveda",
+   "homeremedies",
+   "healthylifestyle",
+   "tips",
+   "sensora",
+   "teluguhealthtips",
+   "habitsthatchangeyourlife",
+   "healthyeating",
+   "cold",
+   "cough",
+   "viralshorts"
+  ]
+ },
+ "instagram": null
+}
