@@ -1737,6 +1737,11 @@ def cmd_generate(force=False):
     photo = get_photo(data.get("photo_query", "healthy lifestyle"), data.get("photo_queries") or [],
                       f"{data.get('poster_title', '')} ({data.get('topic', '')}). Tips: " + "; ".join(data.get("points", [])))
     poster = make_poster(data, photo, os.path.join(OUT, f"{today}.jpg"))
+    try:  # baad mein sirf photo badalni ho to kaam aayega
+        with open(os.path.join(OUT, f"{today}_data.json"), "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False)
+    except Exception:
+        pass
     caption = data["caption"].strip() + "\n\n" + data.get("hashtags", "").strip()
     with open(os.path.join(OUT, f"{today}.txt"), "w", encoding="utf-8") as f:
         f.write(caption)
@@ -1943,6 +1948,32 @@ def cmd_publish():
         results.append((not errors, status))
     bad = [st for ok, st in results if not ok]
     heartbeat("publish", not bad, bad[0] if bad else f"{len(results)} post publish kiye")
+
+
+def cmd_photo_fix(spec):
+    """Aaj ke post ki sirf photo badlo (text wahi). spec: query, queries, title, subtitle, points."""
+    today = dt.date.today().isoformat()
+    p = os.path.join(OUT, f"{today}_data.json")
+    data = {}
+    if os.path.exists(p):
+        data = json.load(open(p, encoding="utf-8"))
+    for k_in, k in (("title", "poster_title"), ("subtitle", "poster_subtitle"), ("points", "points"),
+                    ("topic", "topic")):
+        if spec.get(k_in):
+            data[k] = spec[k_in]
+    query = spec.get("query") or data.get("photo_query") or "healthy lifestyle"
+    subject = f"{data.get('poster_title', '')} ({data.get('topic', '')}). Tips: " + "; ".join(data.get("points", []))
+    photo = get_photo(query, spec.get("queries") or data.get("photo_queries") or [], subject)
+    if not photo:
+        raise RuntimeError("Match karti photo nahi mili - poster nahi badla")
+    make_poster(data, photo, os.path.join(OUT, f"{today}.jpg"))
+    log(f"Aaj ke poster ki photo badal di ({query}).")
+    if data.get("caption"):
+        try:
+            make_carousel(data, photo, os.path.join(OUT, today))
+            log("Carousel cover bhi nayi photo se ban gaya.")
+        except Exception as e:
+            log(f"Carousel nahi badla: {str(e)[:100]}")
 
 
 def cmd_test():
