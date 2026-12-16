@@ -421,8 +421,30 @@ def backup_content(h):
 
 
 # ----------------------------------------------------------------- photo (Pixabay / Pexels, free)
-def _save_photo(url, pid):
-    r = requests.get(url, timeout=120, headers=UA)
+def _get_img(url, tries=4):
+    """Photo download; 429 (bahut requests) aaye to ruk kar dobara try."""
+    r = None
+    for i in range(tries):
+        try:
+            r = requests.get(url, timeout=120, headers=UA)
+            if r.status_code == 200 and len(r.content) > 3000:
+                return r
+            if r.status_code not in (429, 500, 502, 503, 504):
+                return r
+        except Exception:
+            pass
+        time.sleep([4, 10, 20, 30][i])
+    return r
+
+
+def _save_photo(url, pid, alt_urls=()):
+    r = None
+    for u in [url] + [x for x in alt_urls if x and x != url]:
+        r = _get_img(u)
+        if r is not None and r.status_code == 200 and len(r.content) > 3000:
+            break
+    if r is None:
+        raise RuntimeError("photo download nahi hui")
     path = os.path.join(OUT, "_photo.jpg")
     with open(path, "wb") as f:
         f.write(r.content)
@@ -448,8 +470,10 @@ def _photo_candidates(q, used):
                 "safesearch": "true", "per_page": 20, "min_width": 1200, "order": "popular"}, timeout=60)
             for x in r.json().get("hits", [])[:6]:
                 if f"pb{x['id']}" not in used:
-                    out.append({"id": f"pb{x['id']}", "full": x.get("largeImageURL") or x["webformatURL"],
-                                "small": x["webformatURL"], "text": x.get("tags", "")})
+                    w = x["webformatURL"]
+                    out.append({"id": f"pb{x['id']}", "full": x.get("largeImageURL") or w,
+                                "alts": [w.replace("_640.", "_1280."), w], "small": w,
+                                "text": x.get("tags", "")})
         except Exception as e:
             log(f"Pixabay issue: {e}")
     pex = C("PEXELS_API_KEY")
@@ -461,6 +485,7 @@ def _photo_candidates(q, used):
             for p in r.json().get("photos", [])[:5]:
                 if p["id"] not in used:
                     out.append({"id": p["id"], "full": p["src"]["large2x"], "small": p["src"]["medium"],
+                                "alts": [p["src"].get("large"), p["src"].get("original")],
                                 "text": p.get("alt", "")})
         except Exception as e:
             log(f"Pexels issue: {e}")
@@ -476,23 +501,30 @@ def _ai_pick_photo(cands, subject):
     """Gemini ko photos dikha ke poochho: kaunsi photo topic se sach mein match karti hai."""
     import base64
     parts, shown = [], []
+    bad = 0
     for c in cands[:8]:
         try:
-            r = requests.get(c["small"], timeout=40, headers=UA)
-            if r.status_code == 200 and len(r.content) > 3000:
+            time.sleep(0.8)
+            r = _get_img(c["small"], tries=3)
+            if r is None or r.status_code != 200 or len(r.content) <= 3000:
+                bad += 1
+            if r is not None and r.status_code == 200 and len(r.content) > 3000:
                 parts.append({"text": f"Photo {len(shown) + 1}:"})
                 parts.append({"inline_data": {"mime_type": "image/jpeg",
                                               "data": base64.b64encode(r.content).decode()}})
                 shown.append(c)
         except Exception:
             pass
+    if bad:
+        log(f"Photo check: {bad} photo download nahi hui")
     if not shown:
         return None
     parts.append({"text": (f"A health poster is about: {subject}\n"
-                           "Which photo clearly shows this exact subject, so a viewer instantly connects it to the "
-                           "title? Reject photos of a different thing (e.g. tea bags for a kadha/drink post), dark or "
-                           "gloomy photos, sick people, doctors, medicines. Reply with ONLY the photo number, "
-                           "or 0 if none of them fits.")})
+                           "Pick the photo that best fits this poster. It should clearly show the main subject OR its "
+                           "main food/drink/ingredient, activity, or the related body part / healthy lifestyle scene, so "
+                           "a viewer connects it to the title. Reject photos of an unrelated or wrong thing (e.g. tea "
+                           "bags for a kadha post), dark or gloomy photos, sick people, doctors, medicines. "
+                           "Reply with ONLY the photo number, or 0 if none of them fits at all.")})
     key = C("GEMINI_API_KEY")
     for m in gemini_models():
         if m in DEAD_MODELS or m.startswith("gemma"):
@@ -538,9 +570,9 @@ def get_photo(query, alts=None, subject=""):
                     seen.add(c["id"]); more.append(c)
         p2 = _ai_pick_photo(more, subject) if more else None
         order = [p2] if isinstance(p2, dict) else []
-    for c in order[:4]:
+    for c in order[:6]:
         try:
-            return _save_photo(c["full"], c["id"])
+            return _save_photo(c["full"], c["id"], c.get("alts") or ())
         except Exception as e:
             log(f"Photo skip: {str(e)[:80]}")
     log("Topic se match karti photo nahi mili - bina photo wala design banega.")
