@@ -60,6 +60,9 @@ def main():
             m.cmd_generate(force=True)
         elif task == "performance":
             m.cmd_performance()
+        elif task == "sample_video" and os.environ.get("SCRIPT", "").strip().startswith("photo_fix:"):
+            m.cmd_photo_fix(json.loads(os.environ["SCRIPT"].strip()[len("photo_fix:"):] or "{}"))
+            return
         elif task == "sample_video" and os.environ.get("SCRIPT", "").strip().endswith(".json"):
             import scene_video
             scene_video.from_file(os.environ["SCRIPT"].strip())
