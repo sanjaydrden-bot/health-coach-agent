@@ -46,14 +46,14 @@ Rules:
 - Language: natural Hinglish in Roman letters (like Indian Instagram health pages). Simple words.
 - Caption: first line = strong hook (question or surprising fact from the video) with 1 emoji.
   Then 2-4 short lines summarising the video's key points (use the video's own content, do not invent facts).
-  Then a CTA: "Aise hi health tips ke liye @thehealthcoach03 ko follow karein" and
-  "Consultation ke liye Call/WhatsApp: {phone}".
+  Then a CTA: "Aise hi health tips ke liye @thehealthcoach03 ko follow karein, consultation ke liye DM karein."
+- NEVER write any phone or mobile number.
 - Never mention any doctor's name. No guaranteed cures, no medicine advice, no fear-mongering.
 - Hashtags: 12-15 relevant ones mixing Hindi/English health tags (#healthtips #hindihealthtips #indore etc).
 - Title: catchy YouTube Shorts title, max 70 characters, Hinglish, no hashtags.
 
 Return ONLY JSON:
-{{"title": "...", "caption": "...", "hashtags": ["#a", "#b"]}}"""
+{"title": "...", "caption": "...", "hashtags": ["#a", "#b"]}"""
 
 
 def _upload_to_gemini(path):
@@ -86,8 +86,7 @@ def _upload_to_gemini(path):
 
 
 def make_caption(path):
-    phone = m.C("PHONE", "8982264044")
-    prompt = CAPTION_PROMPT.format(phone=phone)
+    prompt = CAPTION_PROMPT
     try:
         f = _upload_to_gemini(path)
         key = m.C("GEMINI_API_KEY")
@@ -115,8 +114,8 @@ def make_caption(path):
         title = re.sub(r"[_\-]+", " ", os.path.splitext(os.path.basename(path))[0]).strip()[:70] or "Health Tip"
         return {"title": title,
                 "caption": (f"{title} 🌿\n\nPoori jaankari video mein dekhiye.\n\n"
-                            f"Aise hi health tips ke liye @thehealthcoach03 ko follow karein.\n"
-                            f"Consultation ke liye Call/WhatsApp: {phone}"),
+                            "Aise hi health tips ke liye @thehealthcoach03 ko follow karein, "
+                            "consultation ke liye DM karein."),
                 "hashtags": ["#healthtips", "#hindihealthtips", "#thehealthcoach", "#indore", "#healthylifestyle",
                              "#fitness", "#nutrition", "#reels", "#shorts"]}
 
@@ -162,7 +161,7 @@ def cmd_videos():
             d = make_caption(path)
             tags = " ".join(t if t.startswith("#") else "#" + t for t in d.get("hashtags", [])[:15])
             rec["title"] = d["title"][:90]
-            rec["caption"] = d["caption"].strip() + ("\n\n" + tags if tags else "")
+            rec["caption"] = m.no_phone(d["caption"]).strip() + ("\n\n" + tags if tags else "")
             save_ledger(led)
         if not rec.get("youtube") and m.C("POST_TO_YOUTUBE", "yes").lower() == "yes":
             try:

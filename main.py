@@ -266,7 +266,8 @@ Rules:
 - Poster text must be in simple Hinglish written in ROMAN (English) letters, not Devanagari.
 - Caption in friendly Hinglish (Roman script), 90-160 words, energetic and warm, with
   3-4 short tips using emojis, ending with:
-  "Free health guidance ke liye Call/WhatsApp karein: {phone}"
+  "Aise hi health tips ke liye @thehealthcoach03 ko follow karein, consultation ke liye DM karein."
+  (NEVER write any phone or mobile number anywhere.)
   and one line: "Ye general jaankari hai, kisi bhi samasya mein doctor se salah zaroor lein."
 - 12-15 hashtags: include the most relevant trending hashtags from the research (only if they fit
   the topic), plus #Indore #TheHealthCoach. No misleading or unrelated trending tags.
@@ -341,9 +342,24 @@ def gemini_any(prompt, use_search=False, rounds=3):
     raise err
 
 
+PHONE_RE = re.compile(r"(?:\+?91[\s-]?)?[6-9]\d{4}[\s-]?\d{5}")
+
+
+def no_phone(text):
+    """Dishu ka niyam: kisi bhi post mein mobile number nahi."""
+    if not isinstance(text, str):
+        return text
+    lines = [ln for ln in text.split("\n")
+             if not PHONE_RE.search(ln) and not re.search(r"call\s*/\s*whatsapp|whatsapp\s*kare", ln, re.I)]
+    return PHONE_RE.sub("", "\n".join(lines)).strip()
+
+
 def parse_content(text):
     m = re.search(r"\{.*\}", text, re.S)
     data = json.loads(m.group(0))
+    for k in ("caption", "video_script", "voice_script_hi"):
+        if k in data:
+            data[k] = no_phone(data[k])
     assert data["poster_title"] and len(data["points"]) >= 3 and data["caption"]
     return data
 
@@ -404,18 +420,17 @@ def make_content():
 def backup_content(h):
     from tip_bank import pick
     topic, title, points, intro, query = pick(h["topics"][-30:])
-    phone = C("PHONE", "8982264044")
     emo = ["\u2705", "\U0001F4AA", "\U0001F33F"]
     caption = (f"{title} \U0001F31F\n\n{intro}\n\n"
                + "\n".join(f"{emo[i % 3]} {p}" for i, p in enumerate(points))
                + f"\n\nChhoti aadatein, badi sehat. Aaj se shuru karein!\n\n"
-               f"Free health guidance ke liye Call/WhatsApp karein: {phone}\n"
+               "Aise hi health tips ke liye @thehealthcoach03 ko follow karein, consultation ke liye DM karein.\n"
                "Ye general jaankari hai, kisi bhi samasya mein doctor se salah zaroor lein.")
     tag = "#" + re.sub(r"[^A-Za-z]", "", topic.title())
     hashtags = (f"{tag} #HealthTips #SwasthJeevan #HealthyLifestyle #Fitness #Wellness "
                 "#HealthyHabits #SehatKiBaat #Indore #IndoreHealth #MPHealth #TheHealthCoach")
     vscript = (f"{title}? {intro} Pehla, {points[0]}. Doosra, {points[1]}. Teesra, {points[2]}. "
-               "Chhoti aadatein, badi sehat. Aisi aur tips ke liye follow karein, aur free guidance ke liye WhatsApp karein.")
+               "Chhoti aadatein, badi sehat. Aisi aur tips ke liye follow karein, aur consultation ke liye DM karein.")
     return {"video_script": vscript, "topic": topic, "why_today": "backup tip (AI busy tha)", "poster_title": title,
             "points": points, "caption": caption, "hashtags": hashtags, "photo_query": query}
 
@@ -719,10 +734,9 @@ def make_poster(data, photo_path, out_path):
     d.rectangle([0, fy, W, H], fill=STRIP)
     d.rectangle([0, fy, W, fy + 8], fill=LIME)
     f1, f2 = font(True, 32), font(False, 28)
-    num = C("PHONE", "8982264044")
     city = C("CITY", "Indore")
-    l1 = f"Call / WhatsApp: {num}  |  {city}"
-    l2 = f"@{C('IG_HANDLE', 'thehealthcoach03')}  \u2022  {C('WEBSITE', 'thehealthcoach.in')}"
+    l1 = f"Follow: @{C('IG_HANDLE', 'thehealthcoach03')}  |  {city}"
+    l2 = f"{C('WEBSITE', 'thehealthcoach.in')}  \u2022  Consultation ke liye DM karein"
     d.text(((W - d.textlength(l1, font=f1)) / 2, fy + 24), l1, font=f1, fill=NAVY_P)
     d.text(((W - d.textlength(l2, font=f2)) / 2, fy + 70), l2, font=f2, fill=LINK_BLUE)
     img.save(out_path, "JPEG", quality=93)
@@ -830,7 +844,7 @@ def story_frame(label, text, bg, idx, out_path):
         f1 = font(True, 48)
         d.text(((SW - d.textlength("The Health Coach", font=f1)) / 2, 1620), "The Health Coach", font=f1, fill="white")
     f2 = font(False, 34)
-    num = "Call / WhatsApp " + C("PHONE", "8982264044")
+    num = "Follow @" + C("IG_HANDLE", "thehealthcoach03")
     d.text(((SW - d.textlength(num, font=f2)) / 2, 1790), num, font=f2, fill=(203, 213, 225))
     img.save(out_path, quality=93)
     return out_path
@@ -1061,8 +1075,8 @@ def end_card(out_path):
         img.paste(lg, (x + 24, y + 18), lg)
         y += lg.height + 110
     f1, f2 = font(True, 64), font(False, 42)
-    for t, f, c in (("SUBSCRIBE karein", f1, ORANGE), ("Free guidance: Call / WhatsApp", f2, (203, 213, 225)),
-                    (C("PHONE", "8982264044"), f1, (255, 255, 255))):
+    for t, f, c in (("SUBSCRIBE karein", f1, ORANGE), ("Consultation ke liye DM karein", f2, (203, 213, 225)),
+                    ("@" + C("IG_HANDLE", "thehealthcoach03"), f1, (255, 255, 255))):
         d.text(((SW - d.textlength(t, font=f)) / 2, y), t, font=f, fill=c)
         y += 100
     img.save(out_path, quality=93)
@@ -1693,7 +1707,7 @@ def make_carousel(data, photo_path, prefix):
     y += 30
     d.rounded_rectangle([64, y, W - 64, y + 150], 30, fill=ORANGE)
     _block(d, "Consultation ke liye DM karein", font(True, 46), 100, y + 22, W - 200, "white")
-    _block(d, "Call / WhatsApp " + C("PHONE", "8982264044"), font(False, 40), 100, y + 84, W - 200, "white")
+    _block(d, "Instagram: @" + C("IG_HANDLE", "thehealthcoach03"), font(False, 40), 100, y + 84, W - 200, "white")
     _paste_logo(d, img, 64, H - 210, 360, 130)
     d.text((W - 64 - d.textlength(C("WEBSITE", "thehealthcoach.in"), font=font(False, 32)), H - 120),
            C("WEBSITE", "thehealthcoach.in"), font=font(False, 32), fill=(203, 213, 225))
@@ -1847,7 +1861,7 @@ def cmd_publish():
         return
     results = []
     for row in rows:
-        r, cap, pid = row["row"], row["caption"], (row.get("photo_id") or "").strip("'")
+        r, cap, pid = row["row"], no_phone(row["caption"]), (row.get("photo_id") or "").strip("'")
         fb_id = row.get("fb_id") or ""
         ig_id = str(row.get("ig_id") or "").strip("'")
         errors, skipped = [], []
