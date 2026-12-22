@@ -47,6 +47,8 @@ def main():
 
     task = (sys.argv[1] if len(sys.argv) > 1 else "").strip() or "auto"
     sched = os.environ.get("SCHEDULE", "")
+    if task == "auto" and os.environ.get("GITHUB_EVENT_NAME") == "push":
+        task = "videos"  # laptop se naya video aaya
     if task == "auto":
         task = {"30 1 * * *": "generate", "30 2 * * *": "generate",
                 "30 15 * * *": "performance"}.get(sched, "publish")
@@ -79,6 +81,12 @@ def main():
         # har run ke aakhir mein: dashboard request + approved posts
         if task in ("generate", "generate_now", "performance", "publish"):
             m.cmd_publish()
+        if task in ("publish", "videos", "generate", "generate_now"):
+            import video_post  # folder wale videos (laptop se aaye) -> YouTube + FB + IG
+            try:
+                video_post.cmd_videos()
+            except Exception as e:
+                m.log(f"Video post ERROR: {e}\n{traceback.format_exc()}")
     except Exception as e:
         ok = False
         m.log(f"ERROR ({task}): {e}\n{traceback.format_exc()}")
@@ -86,6 +94,11 @@ def main():
         m.heartbeat(kind, False, f"{type(e).__name__}: {e}")
     finally:
         prune()
+        try:
+            import video_post
+            video_post.prune_videos()
+        except Exception:
+            pass
     if not ok:
         sys.exit(1)
 
