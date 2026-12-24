@@ -1225,7 +1225,7 @@ def publish_youtube(video_path, title, caption):
     from googleapiclient.http import MediaFileUpload
     yt = youtube_client()
     tags = re.findall(r"#(\w+)", caption)[:15]
-    body = {"snippet": {"title": (title + " #shorts")[:100], "description": caption[:4900],
+    body = {"snippet": {"title": (title if "#" in title else title + " #shorts")[:100], "description": caption[:4900],
                         "tags": tags, "categoryId": "26", "defaultLanguage": "hi"},
             "status": {"privacyStatus": C("YOUTUBE_PRIVACY", "public"),
                        "selfDeclaredMadeForKids": False}}
