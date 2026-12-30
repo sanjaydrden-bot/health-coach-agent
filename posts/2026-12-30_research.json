@@ -1,0 +1,384 @@
+{
+ "trends": [
+  {
+   "q": "lok sabha 8th cpc pension",
+   "traffic": "200+",
+   "news": [
+    "8th Pay Commission: Why Budget 2027 May Bring No Salary Hike News",
+    "Pension revision 8th Pay Commission: What govt said in Lok Sabha on pension increase for employees | Full statement"
+   ]
+  },
+  {
+   "q": "bandhan bank",
+   "traffic": "200+",
+   "news": [
+    "Explained: Why cyberattacks on Indian banks risen in December 2026",
+    "Financial institutions' losses from cyber incidents rise over 5x in 2026"
+   ]
+  },
+  {
+   "q": "shah rukh khan king box office",
+   "traffic": "1000+",
+   "news": [
+    "Is Shah Rukh Khan's Latest Really A KING-Sized Disappointment?",
+    "Siddharth Anand reacts to claims of paid negativity as ‘King’ crosses Rs 350 crore worldwide"
+   ]
+  },
+  {
+   "q": "ivana",
+   "traffic": "200+",
+   "news": [
+    "காதலரை மணந்தார் இவானா!",
+    "'லவ் டுடே' நாயகி இவானாவுக்கு கல்யாணமா? காதலருடன் இருக்கும் வைரல் போட்டோஸ்!"
+   ]
+  },
+  {
+   "q": "thu vs sco",
+   "traffic": "500+",
+   "news": [
+    "Perth Scorchers v Sydney Thunder: match preview",
+    "Match Predictions: Big Bash League 2026-27 - 17th Match - Perth Scorchers vs Sydney Thunder - December 30th"
+   ]
+  },
+  {
+   "q": "tax",
+   "traffic": "500+",
+   "news": [
+    "Blackstone says IIFL Finance investment to close after CCI approval, irrespective of Rs 9,292 cr tax proceed..",
+    "IIFL Finance gets interim tax relief, but re-rating triggers remain scarce"
+   ]
+  },
+  {
+   "q": "why market is down today",
+   "traffic": "200+",
+   "news": [
+    "Stock Market Today Live, December 30: Sensex down 400 pts, Nifty trades at 25,116.40; BSE, Jio Finance top losers",
+    "Rising crude, global tensions Sink indices"
+   ]
+  },
+  {
+   "q": "nse sagar defence engineering",
+   "traffic": "2000+",
+   "news": [
+    "Sagar Defence Engineering valued at $2.3 billion after India market debut",
+    "Sagar Defence Engineering IPO listing: Shares debut at ₹105, a 7.1% premium"
+   ]
+  },
+  {
+   "q": "jio finance share",
+   "traffic": "200+",
+   "news": [
+    "Irdai grants licence to Jio Allianz General Insurance to operate in India",
+    "Jio Allianz General Insurance gets Irdai registration"
+   ]
+  },
+  {
+   "q": "ಚಿನ್ನದ ಬೆಲೆ",
+   "traffic": "5000+",
+   "news": [
+    "2026 ರಲ್ಲಿ 15% ಕುಸಿದ ಚಿನ್ನ; 2027 ರಲ್ಲಿ 20% ಏರಿಕೆಯಾಗುತ್ತದೆಯೇ? ಗೋಲ್ಡ್‌ಮನ್ ಸ್ಯಾಕ್ಸ್, UBS ಅಂದಾಜುಗಳ ವಿವರ ಇಲ್ಲಿದೆ",
+    "Today's Bengaluru Gold Rate: ದಿಢೀರ್ ಇಳಿಕೆ ಕಂಡ ಚಿನ್ನದ ಬೆಲೆ, 22 ಕ್ಯಾರೆಟ್ ಚಿನ್ನದ ಬೆಲೆಯಲ್ಲಿ ದಾಖಲೆ 1,700 ರೂ ಇಳಿಕೆ,"
+   ]
+  }
+ ],
+ "health_trends": [
+  {
+   "q": "bandhan bank",
+   "traffic": "200+",
+   "news": [
+    "Explained: Why cyberattacks on Indian banks risen in December 2026",
+    "Financial institutions' losses from cyber incidents rise over 5x in 2026"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "Beyond Screening: What Early Action on Diabetes Must Mean for India",
+   "source": "orfonline.org",
+   "feed": "India health news"
+  },
+  {
+   "title": "10th Siddha Day Celebrated in Chennai with the Theme ‘Siddha for One Health’",
+   "source": "Press Information Bureau",
+   "feed": "India health news"
+  },
+  {
+   "title": "PharmEasy Report Highlights India's Changing Health Trends",
+   "source": "BW Healthcare World",
+   "feed": "India health news"
+  },
+  {
+   "title": "India eyes global medical tourism boom, set to fix hospital pricing, visas and patient safety",
+   "source": "The Indian Express",
+   "feed": "India health news"
+  },
+  {
+   "title": "Indian-origin nurse stabbed to death on duty at Canada mental health centre; suspect held",
+   "source": "The Times of India",
+   "feed": "India health news"
+  },
+  {
+   "title": "Parl panel seeks global health insurance portability under Heal in India",
+   "source": "Business Standard",
+   "feed": "India health news"
+  },
+  {
+   "title": "For India’s pregnant women, climate change brings more than heat",
+   "source": "The South First",
+   "feed": "India health news"
+  },
+  {
+   "title": "Celebrating the power of vaccines: How India’s immunisation drive is transforming public health",
+   "source": "DD News",
+   "feed": "India health news"
+  },
+  {
+   "title": "Digital health in India is progressing, but is it taking the elderly along?",
+   "source": "The Hindu",
+   "feed": "India health news"
+  },
+  {
+   "title": "Jio Allianz becomes India’s 30th general insurer with Irdai registration",
+   "source": "The New Indian Express",
+   "feed": "India health news"
+  },
+  {
+   "title": "Indian-origin nurse stabbed to death at Ottawa mental health facility; suspect held | World News",
+   "source": "Hindustan Times",
+   "feed": "India health news"
+  },
+  {
+   "title": "Indian-Origin Nurse Stabbed To Death At Canada Mental Health Centre",
+   "source": "NDTV",
+   "feed": "India health news"
+  },
+  {
+   "title": "Indian-origin nurse killed in stabbing at mental health centre in Canada's Ottawa",
+   "source": "The Week",
+   "feed": "India health news"
+  },
+  {
+   "title": "Epidemic Preparedness Funding for NGOs in India: International Grants, CSR Opportunities and Public Health Partnerships",
+   "source": "fundsforNGOs",
+   "feed": "India health news"
+  },
+  {
+   "title": "Can Indian healthcare get cheaper?",
+   "source": "The Ken",
+   "feed": "India health news"
+  },
+  {
+   "title": "Inspector dies after falling from 11th floor of Indore hospital; suicide suspected",
+   "source": "The New Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Union Health Minister Nadda, CM Mohan Yadav Review Progress of Health Sector in Madhya Pradesh",
+   "source": "News On AIR",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Cop dies after falling from 11th floor of Indore hospital",
+   "source": "ThePrint",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Indore TI falls from 11th floor while speaking to wife: Admitted 2 days ago; under stress after daughter's ...",
+   "source": "Bhaskar English",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh police inspector dies after falling from 11th floor of Indore hospital",
+   "source": "Vartha Bharati",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh man denied health insurance claim after Star Health cites normal vital signs during hospit",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Indore hospital services hit as 1,000-plus workers strike over unpaid wages",
+   "source": "India Today",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh’s 2026 health year brought more medical seats and major controversies — Bhopal",
+   "source": "NYOOOZ",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Indore echoes in Goregaon water scare",
+   "source": "Mumbai Mirror",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Court Refuses Transit Warrant To Madhya Pradesh Police For Husband Of Kumbh Mela Viral Model",
+   "source": "ETV Bharat",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Magistrate Denies Transit Warrant For Kumbh Mela Woman's Partner",
+   "source": "Rediff.com",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "MP Cabinet approves Rs 18,000 crore package for agriculture, health, women empowerment",
+   "source": "DD News",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Keralam: Madhya Pradesh Police arrest Farman Khan in Monalisa minor marriage case; hospitalised after balcony jump",
+   "source": "Organiser",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh police denied transit warrant for Kumbh Mela viral girl's husband Farman Khan",
+   "source": "Onmanorama",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Indore Gym tied to Salman Khan brand sealed over used syringes, testosterone ampoules",
+   "source": "The New Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "2026 मं: स्वास्थ्य अऊ सिच्छा बर लड़ई",
+   "source": "People's Archive of Rural India",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "वैश्विक स्वास्थ्य: 2027 में बेहतरी की उम्मीद जगाते 12 अहम संकेत",
+   "source": "UN News",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "रोज़गार सृजन के प्रेरक के रूप में स्वास्थ्य एवं शिक्षा",
+   "source": "Drishti IAS",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "BBC News Gujarati. . Health : આ બીમારીના દર્દીઓને કેમ બાંધી રાખવા પડે છે?\n#health  #mentalhealth #schizophrenia",
+   "source": "Facebook",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "कुंभ राशि 2027 राशिफल: जानें स्वास्थ्य, करियर और आर्थिक स्थिति में क्या होंगे बदलाव",
+   "source": "AajTak",
+   "feed": "Hindi health"
+  }
+ ],
+ "errors": [],
+ "youtube": {
+  "videos": [
+   {
+    "title": "अदरक खाने वाले जरूर देखें 😱 #factsinhindi #shorts #ytshorts",
+    "views": 9869922,
+    "likes": 0,
+    "channel": "Ayush Speaks "
+   },
+   {
+    "title": "🌿 Saag Ke Amazing Benefits 😱 | Sarson, Bathua, Palak & Methi #healthtips #desinuskhe",
+    "views": 7285616,
+    "likes": 48310,
+    "channel": "VITA LABS"
+   },
+   {
+    "title": "पेट की चर्बी कम करने के लिए पिएं अदरक का ये ड्रिंक 😱 | Ginger Fat Loss Drink | Weight Loss Tips#yt",
+    "views": 4157582,
+    "likes": 53437,
+    "channel": "Pooja's Home Kitchen"
+   },
+   {
+    "title": "सुबह भीगे चने, मेथी और ड्राई फ्रूट्स खाने के फायदे | Subhash Goyal | Upasana Singh",
+    "views": 2320486,
+    "likes": 54812,
+    "channel": "Goyal Sahab Chandigarh Wale"
+   },
+   {
+    "title": "Urinary Health के लिए जाने घरेलू नुस्खा Amezing Health Tips#trending#viral#shorts#health",
+    "views": 2250821,
+    "likes": 14143,
+    "channel": "Saba Ki Duniya "
+   },
+   {
+    "title": "Powerful Digestive Powder | Ajwain, Jeera, Saunf & Methi Dana #shorts #recipe #healthy #food",
+    "views": 2195453,
+    "likes": 21409,
+    "channel": "cook with komal"
+   },
+   {
+    "title": "BP Low Ho To Kya Karein? 😱 5 Steps Ghar Pe | Hypotension Treatment #hypotension #lowbp #health",
+    "views": 1828553,
+    "likes": 33926,
+    "channel": "Ur Family Physician"
+   },
+   {
+    "title": "बच्चे का वजन नहीं बढ़ रहा? 🤱 Breastfeeding करते समय ये गलतियां न करें! #newborncare #babyweightgain",
+    "views": 1726672,
+    "likes": 22390,
+    "channel": "Sonalee Redkar"
+   },
+   {
+    "title": "कैसे पहचानें Fatty Liver? | Dr. Shiv Sarin | Shubhankar Mishra | Health Tips",
+    "views": 1564672,
+    "likes": 21005,
+    "channel": "Shubhankar Mishra "
+   },
+   {
+    "title": "सुबह उठते ही ये 6 अभ्यास आपकी जिंदगी बदल देंगे!",
+    "views": 1490939,
+    "likes": 31376,
+    "channel": "Anita&shiv Fitness Yoga "
+   },
+   {
+    "title": "🌿 Kishmish, Anar Aur Saunf Ka Healthy Drink 🌿 #shorts",
+    "views": 1357016,
+    "likes": 4248,
+    "channel": "7k Kitchen"
+   },
+   {
+    "title": "Rapid Fire Shiv Sarin | Shubhankar Mishra | Fatty liver | Health Tips",
+    "views": 1313797,
+    "likes": 19954,
+    "channel": "Shubhankar Mishra "
+   },
+   {
+    "title": "भुना अदरक और गुड़ की कैंडी! खाँसी-ज़ुकाम का असरदार घरेलू नुस्ख़ा #Shorts #facts",
+    "views": 823001,
+    "likes": 36529,
+    "channel": "Fact storm 5N"
+   },
+   {
+    "title": "जिंदा रहने तक घुटना दर्द नहीं होगा, हल्दी का उपाय | Acharya Shri Kaushik Ji Maharaj",
+    "views": 742921,
+    "likes": 12273,
+    "channel": "Acharya Shri Kaushik Ji Maharaj"
+   },
+   {
+    "title": "Food Facts for Healthy Ageing and Longevity | Nutrition Tips #shorts #health",
+    "views": 726468,
+    "likes": 4685,
+    "channel": "Health Fact Doctor"
+   }
+  ],
+  "hashtags": [
+   "desinuskhe",
+   "healthtips",
+   "factsinhindi",
+   "healthylifestyle",
+   "homeremedies",
+   "digestiontips",
+   "indianhomeremedies",
+   "gasrelief",
+   "facts",
+   "adrak",
+   "knowledge",
+   "hindi",
+   "information",
+   "yt",
+   "ayurvedictips"
+  ]
+ },
+ "instagram": null
+}
