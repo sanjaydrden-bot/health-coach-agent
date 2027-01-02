@@ -1,0 +1,384 @@
+{
+ "trends": [
+  {
+   "q": "thu vs sco",
+   "traffic": "500+",
+   "news": [
+    "Thunder's squad confirmed for Welcome Match",
+    "Big Bash League 2026-27: BBL Match 21 - Sydney Thunder vs Perth Scorchers - January 2nd"
+   ]
+  },
+  {
+   "q": "cricket australia",
+   "traffic": "200+",
+   "news": [
+    "Head has no ambition to be Australia's next Test captain",
+    "‘Big numbers’: Head weighs up PSL but lukewarm on Test captaincy"
+   ]
+  },
+  {
+   "q": "mcc",
+   "traffic": "1000+",
+   "news": [
+    "NEET PG 2026 qualifying percentile reduced by 10, check revised cutoff scores",
+    "NEET PG 2026 Round 3 Registration Begins After Delay - MCC Releases Full Counselling Schedule"
+   ]
+  },
+  {
+   "q": "സല്മാന് ഖാന്",
+   "traffic": "200+",
+   "news": [
+    "പുതുവത്സരദിനത്തിൽ ആ നടിയുമായുള്ള ബന്ധം ഔദ്യോഗികമാക്കി സൽമാൻ? ആരാധകരെ ആശങ്കയിലാക്കി രണ്ടാമത്തെ ചിത്രം",
+    "സല്‍മാന്‍ ഖാന്‍റെ കണ്ണിന് താഴെ ചതവ്, കരിനീലിച്ച പാടുകള്‍; ഹാപ്പി ന്യൂ ഇയറെന്ന് താരം! ആശങ്കയില്‍ ആരാധകര്‍"
+   ]
+  },
+  {
+   "q": "board of control for cricket in india",
+   "traffic": "200+",
+   "news": [
+    "Kohli-Rohit 'Don't Look Gambhir In The Eye' Anymore As India Dressing Room Rift Laid Bare",
+    "BCCI wants Rohit Sharma, Virat Kohli in leadership group to steady dressing room ahead of World Cup"
+   ]
+  },
+  {
+   "q": "अशोक डिंडा",
+   "traffic": "200+",
+   "news": [
+    "'सॉरी नेताजी...' बंगाल सरकार में मंत्री अशोक डिंडा के साथ ईशान किशन की मस्ती, दिल छू लेगा VIDEO",
+    "अशोक डिंडा की टांग खिंचाई कर रहे थे ईशान किशन, फिर 'सॉरी नेताजी' कहकर लगाई दौड़- Video"
+   ]
+  },
+  {
+   "q": "ஆஸ்திரேலியா தேசிய கிரிக்கெட் அணி",
+   "traffic": "200+",
+   "news": [
+    "சென்னை டெஸ்ட்டுக்கான டிக்கெட் விற்பனை 4-ஆம் தேதி தொடக்கம்",
+    "சென்னையில் இந்தியா - ஆஸ்திரேலியா டெஸ்ட்: 4-ந்தேதி டிக்கெட் விற்பனை"
+   ]
+  },
+  {
+   "q": "वाराणसी",
+   "traffic": "200+",
+   "news": [
+    "संस्कृति ने अपने नाम किया मिस बनारस का ताज, VIDEO",
+    "संस्कृति मिश्रा के सिर सजा मिस-बनारस का ताज: प्रतिभा और आत्मविश्वास से जीता खिताब, शालिनी फर्स्ट रनरअप"
+   ]
+  },
+  {
+   "q": "পতাকা",
+   "traffic": "1000+",
+   "news": [
+    "‘ক্ষমতার চেয়ার টলমল করছে’! তৃণমূলের প্রতিষ্ঠা দিবসে বিজেপি-কে কটাক্ষ মমতার, জানালেন, এ বার পাল্টা জবাব",
+    "Aroop Biswas: বিজেপির হাত ধরেছিলেন মমতা বন্দ্যোপাধ্যায় ? বেইমান, গদ্দার বলে বিস্ফোরক"
+   ]
+  },
+  {
+   "q": "എമിറേറ്റ്സ്",
+   "traffic": "200+",
+   "news": [
+    "ദുബായ് രാജ്യാന്തര വിമാനത്താവളം; തിരക്കിനിടെയിലും നടപടികൾ വേഗത്തിലാക്കാൻ വഴികളേറെ",
+    "'നാല് മണിക്കൂർ മുൻപ് വിമാനത്താവളത്തിലെത്തണം': യാത്രക്കാർക്ക് കർശന നിർദേശവുമായി എമിറേറ്റ്സ്"
+   ]
+  }
+ ],
+ "health_trends": [
+  {
+   "q": "board of control for cricket in india",
+   "traffic": "200+",
+   "news": [
+    "Kohli-Rohit 'Don't Look Gambhir In The Eye' Anymore As India Dressing Room Rift Laid Bare",
+    "BCCI wants Rohit Sharma, Virat Kohli in leadership group to steady dressing room ahead of World Cup"
+   ]
+  }
+ ],
+ "news": [
+  {
+   "title": "AI and the Search for Abortion Care in India",
+   "source": "orfonline.org",
+   "feed": "India health news"
+  },
+  {
+   "title": "Could India's patent reforms delay generic medicines and weaken public health safeguards?",
+   "source": "ET Government",
+   "feed": "India health news"
+  },
+  {
+   "title": "India expands health coverage, affordable healthcare and disease prevention in 2026",
+   "source": "DD India",
+   "feed": "India health news"
+  },
+  {
+   "title": "Health for All in 2026",
+   "source": "www.pib.gov.in",
+   "feed": "India health news"
+  },
+  {
+   "title": "Homoeopathy association seeks integration into government hospitals, public health programmes",
+   "source": "The New Indian Express",
+   "feed": "India health news"
+  },
+  {
+   "title": "New COVID variant, Ebola, Yellow Fever: What India's airport rules say, and where they clash",
+   "source": "Governance Now",
+   "feed": "India health news"
+  },
+  {
+   "title": "2027 Outlook: AI and Digital Health Set to Redefine India's Cardiovascular Care",
+   "source": "BioSpectrum India",
+   "feed": "India health news"
+  },
+  {
+   "title": "Indian-origin nurse stabbed to death by patient at Canada mental health hospital",
+   "source": "India Today",
+   "feed": "India health news"
+  },
+  {
+   "title": "India needs a clean air programme that puts public health first, says new report",
+   "source": "The Hindu",
+   "feed": "India health news"
+  },
+  {
+   "title": "ABDM: GoI Launches Revamped “Aarogya Setu App” For Personal Health Record",
+   "source": "Industry Odisha",
+   "feed": "India health news"
+  },
+  {
+   "title": "Medical breakthroughs and mounting health burdens: How India navigated healthcare in 2026",
+   "source": "The South First",
+   "feed": "India health news"
+  },
+  {
+   "title": "India Holds 59 Percent of the Top Five Healthcare Billionaire Fortunes",
+   "source": "CEOWORLD magazine",
+   "feed": "India health news"
+  },
+  {
+   "title": "Govt to inaugurate Rs 82-crore healthcare projects: Health Minister",
+   "source": "The Tribune",
+   "feed": "India health news"
+  },
+  {
+   "title": "Catholic Educators Receive Training in Mental Health and Child Well-being",
+   "source": "Catholic Connect",
+   "feed": "India health news"
+  },
+  {
+   "title": "Cancer vaccines, gene therapy, AI: The big healthcare advances in India in 2026",
+   "source": "The Indian Express",
+   "feed": "India health news"
+  },
+  {
+   "title": "Inspector dies after falling from 11th floor of Indore hospital; suicide suspected",
+   "source": "The New Indian Express",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Union Health Minister Nadda, CM Mohan Yadav Review Progress of Health Sector in Madhya Pradesh",
+   "source": "News On AIR",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "A minor toe wound led to gangrene, multiple surgeries and the loss of a man's left foot; MP consumer comm",
+   "source": "The Times of India",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh’s 2026 health year brought more medical seats and major controversies — Bhopal",
+   "source": "NYOOOZ",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Indore hospital services hit as 1,000-plus workers strike over unpaid wages",
+   "source": "India Today",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Indore echoes in Goregaon water scare",
+   "source": "Mumbai Mirror",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Gaps in govt cancer care push patients in Madhya Pradesh towards private hospitals",
+   "source": "Medical Dialogues",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Magistrate Refuses Transit Warrant To Madhya Pradesh Police For Husband Of Kumbh Mela Viral Model",
+   "source": "ETV Bharat",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh Government Promotes 18 IAS Officers to Super Time Scale",
+   "source": "Whispers in the Corridors",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "MP: Police Inspector dies by suicide after jumping from 11th floor of Indore hospital; family accuses SP of harassment, demands probe",
+   "source": "https://www.indiagazette.com/",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "TI jumps from 11th floor after SP allegedly insulted him: He had complained of pressure to collect money; j...",
+   "source": "Bhaskar English",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh police denied transit warrant for Kumbh Mela viral girl's husband Farman Khan",
+   "source": "Onmanorama",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Year Ender 2026: Madhya Pradesh shapes up as a 'medical hub' in a year of achievements and ground-level challenges",
+   "source": "Hindusthan Samachar English",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "MP Takes Healthcare to Liquor Shops: Doctors Screen and Counsel Habitual Drinkers in Sagar | Know the Reasons Behind",
+   "source": "Aabkari Times",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "Madhya Pradesh government promotes 26 IAS officers to Selection Grade, issues new postings",
+   "source": "Whispers in the Corridors",
+   "feed": "MP / Indore"
+  },
+  {
+   "title": "स्वास्थ्य में होगा सुधार और धन लाभ के बन रहे हैं योग",
+   "source": "AajTak",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "सुख स्वास्थ्य बीमा योजना: हिमाचल सरकार ने कर्मचारियों का पंजीकरण किया अनिवार्य, आउटसोर्स व MDM वर्कर भी शामिल",
+   "source": "Jagran",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "हिमाचल प्रदेश में 'मुख्यमंत्री सुख स्वास्थ्य बीमा योजना' शुरू, 10 लाख रुपये तक होगा कैशलेस इलाज",
+   "source": "India TV Hindi",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "2026 में सभी के लिए स्वास्थ्य",
+   "source": "www.pib.gov.in",
+   "feed": "Hindi health"
+  },
+  {
+   "title": "किशोरी मेले में शिक्षा और स्वास्थ्य पर जागरूक किया: सिद्धार्थनगर के उसका बाजार में स्वाभिमान समिति ने आयोजन...",
+   "source": "Dainik Bhaskar",
+   "feed": "Hindi health"
+  }
+ ],
+ "errors": [],
+ "youtube": {
+  "videos": [
+   {
+    "title": "अदरक खाने वाले जरूर देखें 😱 #factsinhindi #shorts #ytshorts",
+    "views": 11657437,
+    "likes": 0,
+    "channel": "Ayush Speaks "
+   },
+   {
+    "title": "Urinary Health के लिए जाने घरेलू नुस्खा Amezing Health Tips#trending#viral#shorts#health",
+    "views": 2724112,
+    "likes": 16910,
+    "channel": "Saba Ki Duniya "
+   },
+   {
+    "title": "कैसे पहचानें Fatty Liver? | Dr. Shiv Sarin | Shubhankar Mishra | Health Tips",
+    "views": 1927354,
+    "likes": 27113,
+    "channel": "Shubhankar Mishra "
+   },
+   {
+    "title": "Rapid Fire Shiv Sarin | Shubhankar Mishra | Fatty liver | Health Tips",
+    "views": 1711740,
+    "likes": 25595,
+    "channel": "Shubhankar Mishra "
+   },
+   {
+    "title": "4 Step Home Mobility Excercises for Better Flexibility. #spinemobility #hipmobility #healthtips",
+    "views": 1599911,
+    "likes": 8140,
+    "channel": "Flex Flow Daily"
+   },
+   {
+    "title": "প্রস্রাবের রং দেখে চিনুন শরীরের বিপদের সংকেত! 😱 #UrineColor #HealthTips #Shorts",
+    "views": 1464499,
+    "likes": 25321,
+    "channel": "স্বাস্থ্যই সম্পদ | Dr Kishore Kumar Roy"
+   },
+   {
+    "title": "Food Facts for Healthy Ageing and Longevity | Nutrition Tips #shorts #health",
+    "views": 1252280,
+    "likes": 8339,
+    "channel": "Health Fact Doctor"
+   },
+   {
+    "title": "Weakness, Constipation, Low Iron & Weak Eyes? 😱 Ye 10 Foods Khao #foodfacts #healthfacts #healthtips",
+    "views": 1104073,
+    "likes": 14111,
+    "channel": "healthxnaveen"
+   },
+   {
+    "title": "टॉयलेट में मोबाइल लेकर जाते हैं? सावधान! 🚨 हो सकती है Piles की समस्या | Health Tips",
+    "views": 1047598,
+    "likes": 24174,
+    "channel": "DELHI ORTHO and HEART CARE GURUGRAM "
+   },
+   {
+    "title": "Risks of Using Phones in Bathroom 😱#rectalhealth #guthealth#healthyhabits #healthawareness#health",
+    "views": 869843,
+    "likes": 10230,
+    "channel": "Kannada Health and Fitness"
+   },
+   {
+    "title": "Drink Water, Walk 10,000 Steps & Sleep Well: 7 Health Tips for 2027 | Healthy Habits | AsalaKatha",
+    "views": 812041,
+    "likes": 13182,
+    "channel": "News18 Odia"
+   },
+   {
+    "title": "Still Drinking Soft Drinks? Shocking Health Risks You Should Know! | Dr. Vikrant Singh Thakur",
+    "views": 803004,
+    "likes": 17253,
+    "channel": "V Media Health"
+   },
+   {
+    "title": "Is Drinking Beer Safe? | Dr. Shiv Sarin | Shubhankar Mishra | Health Tips",
+    "views": 739025,
+    "likes": 10230,
+    "channel": "Shubhankar Mishra "
+   },
+   {
+    "title": "#motivation",
+    "views": 733359,
+    "likes": 0,
+    "channel": "Fact Alik"
+   },
+   {
+    "title": "అన్నం తిన్న వెంటనే పడుకుంటున్నారా? 😱 ఈ తప్పు చేయకండి! | Digestion Tips Telugu #shorts",
+    "views": 714773,
+    "likes": 6038,
+    "channel": "health machaa"
+   }
+  ],
+  "hashtags": [
+   "factsinhindi",
+   "homeremedies",
+   "facts",
+   "healthtips",
+   "adrak",
+   "knowledge",
+   "hindi",
+   "information",
+   "health",
+   "motivation",
+   "healthylifestyle",
+   "success",
+   "urinecolor",
+   "প",
+   "inspiration"
+  ]
+ },
+ "instagram": null
+}
